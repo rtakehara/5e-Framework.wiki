@@ -1,0 +1,1 @@
+Normal rolls, dice macros, d20 rolls, initiative and custom markdown syntax
