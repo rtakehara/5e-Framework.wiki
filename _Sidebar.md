@@ -21,3 +21,4 @@
 - [Markdown](Markdown)
 - [Troubleshooting](Troubleshooting)
 - [Changelog](Changelog)
+- [MapTool](MapTool)
