@@ -1,3 +1,14 @@
+  - [How do I install 5e-Framework?](#how-do-i-install-5e-framework)
+  - [Were I can get more Monsters, Spells and Character Options?](#were-i-can-get-more-monsters-spells-and-character-options)
+  - [Sometimes when I roll dice the roll works but I get a bunch of text.](#sometimes-when-i-roll-dice-the-roll-works-but-i-get-a-bunch-of-text)
+  - [Is it available in `insert language here`?](#is-it-available-in-insert-language-here)
+  - [Can I help translating it to `insert language here`?](#can-i-help-translating-it-to-insert-language-here)
+  - [Does it work on Mobile?](#does-it-work-on-mobile)
+  - [Does it Support Fog of War/Dynamic Lighting?](#does-it-support-fog-of-wardynamic-lighting)
+  - [What are the advantages over Roll20?](#what-are-the-advantages-over-roll20)
+  - [Does it have D&D Beyond integration?](#does-it-have-dd-beyond-integration)
+  - [Does support Pathfinder 2?](#does-support-pathfinder-2)
+
 ### How do I install 5e-Framework?
 
 You don't install it, a framework is just a campaign file for MapTool with a lot of code that makes the interface between an RPG and MapTool easier, like character sheets, dice rolls. you just open it and create your own stuff.
