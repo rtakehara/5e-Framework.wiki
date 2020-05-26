@@ -18,7 +18,7 @@ That's not a question. If you mean the following:
 
 `« if(matches(text,"Initiative.*")==1,macroLink("[Set initiative]","Set Initiative@Lib:Character","","tokenName="+tokenName+";value="+formulaNormal),"") =  » « if(matches(text,"Initiative.*")==1,macroLink("[Adv]","Set Initiative@Lib:Character","","tokenName="+tokenName+";value="+adv),"") =  » « if(matches(text,"Initiative.*")==1,macroLink("[Dis]","Set Initiative@Lib:Character","","tokenName="+tokenName+";value="+dis),"") =  » « if(matches(text,"Initiative.*")==1 && output!="all"," ","") =  »`
 
-This is a maptool option that expands hidden GM text, go to Edit>Preferences... and under "Chat", check "Use ToolTips for Inline Rolls" to get rid of it.
+This is a maptool option that expands hidden GM text, go to **Edit>Preferences...** and under **Chat**, check **Use ToolTips for Inline Rolls** to get rid of it.
 
 ### Is it available in `insert language here`?
 
