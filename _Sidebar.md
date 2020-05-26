@@ -2,21 +2,21 @@
 
 **Tools**
 
-- [Character Creation Wizard](Character-Creation-Wizard)
-- [Compendium](Compendium)
-- [Dice Roller](Dice-Roller)
-- [Manage Party](Manage-Party)
-- [Notebooks](Notebooks)
-- [NPC Tokens](NPC-Tokens)
-- [PC Tokens](PC-Tokens)
-- [Pin Tokens](Pin-Tokens)
-- [Other Macros](Other-Macros)
+- **[PC Tokens](PC-Tokens)**
+- **[NPC Tokens](NPC-Tokens)**
+- **[Character Creation](Character-Creation)**
+- **[Compendium](Compendium)**
+- **[Notebooks](Notebooks)**
 - [Search Tool](Search-Tool)
+- [Dice Roller](Dice-Roller)
+- [Pin Tokens](Pin-Tokens)
+- [Manage Party](Manage-Party)
+- [Other Macros](Other-Macros)
 - [Settings](Settings)
 
 **Help**
 
-- [Video Tutorials](Video-Tutorials)
+- **[Video Tutorials](Video-Tutorials)**
+- **[FAQ](FAQ)**
 - [Markdown](Markdown)
-- [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
