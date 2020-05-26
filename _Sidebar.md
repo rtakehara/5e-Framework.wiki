@@ -20,3 +20,4 @@
 - **[FAQ](FAQ)**
 - [Markdown](Markdown)
 - [Troubleshooting](Troubleshooting)
+- [Changelog](Changelog)
