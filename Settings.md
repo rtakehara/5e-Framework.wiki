@@ -1,0 +1,1 @@
+list of settings and how to use them
