@@ -17,3 +17,13 @@ That's not a question. If you mean the following:
 `« if(matches(text,"Initiative.*")==1,macroLink("[Set initiative]","Set Initiative@Lib:Character","","tokenName="+tokenName+";value="+formulaNormal),"") =  » « if(matches(text,"Initiative.*")==1,macroLink("[Adv]","Set Initiative@Lib:Character","","tokenName="+tokenName+";value="+adv),"") =  » « if(matches(text,"Initiative.*")==1,macroLink("[Dis]","Set Initiative@Lib:Character","","tokenName="+tokenName+";value="+dis),"") =  » « if(matches(text,"Initiative.*")==1 && output!="all"," ","") =  »`
 
 This is a maptool option that expands hidden GM text, go to Edit>Preferences... and under "Chat", check "Use ToolTips for Inline Rolls" to get rid of it.
+
+### Is it available in `insert language here`?
+
+No
+
+### Can I help translating it to `insert language here`?
+
+Not yet, you *could* translate on your own, but updating would be a pain so I do not recommend it, I need to figure out how to centralize all text used in the framework so language would be mostly unaffected by version.
+
+I know it's not the same thing, but you can translate the Monsters, Features and Additional Features, spells and items may break so some testing is required.
