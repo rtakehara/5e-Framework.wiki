@@ -1,5 +1,7 @@
 ### [Home](Home)
 
+- [Getting Started](Getting Started)
+
 **Tools**
 
 - **[PC Tokens](PC-Tokens)**
