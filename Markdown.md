@@ -1,0 +1,1 @@
+Default and custom syntax
