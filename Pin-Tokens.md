@@ -1,0 +1,1 @@
+Pin tokens store notes about an encounter, including money, items and XP
