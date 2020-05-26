@@ -27,3 +27,27 @@ No
 Not yet, you *could* translate on your own, but updating would be a pain so I do not recommend it, I need to figure out how to centralize all text used in the framework so language would be mostly unaffected by version.
 
 I know it's not the same thing, but you can translate the Monsters, Features and Additional Features, spells and items may break so some testing is required.
+
+### Does it work on Mobile?
+
+No
+
+### Does it Support Fog of War/Dynamic Lighting?
+
+Yes
+
+### What are the advantages over Roll20?
+
+MapTool is free, open source and extremely flexible, It's not browser based so you have to download and install it, but because of that, it doesn't depend on a remote server and you can have really high resolution images. If you don't find a framework for your RPG of choice, you can make your own and share with others.
+
+The 5e Framework is a D&D 5th edition framework, it's easy to edit content and it automates a lot of rolls other gameplay mechanics.
+
+Some of these advantages are subjective to your expectations, use the tool best suited for you.
+
+### Does it have D&D Beyond integration?
+
+No
+
+### Does support Pathfinder 2
+
+There are Pathfinder 2 frameworks made by others, 5e Framework doesn't, its a D&D framework.
