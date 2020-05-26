@@ -1,8 +1,3 @@
-#### 2.4.5
-
-* Design and quality of life improvements
-* minor bug fixes
-
 #### 2.4.4
 
 * Misspelling on class setup now doesn't break the class tables
