@@ -1,0 +1,124 @@
+#### 2.4.5
+
+* Design and quality of life improvements
+* minor bug fixes
+
+#### 2.4.4
+
+* Misspelling on class setup now doesn't break the class tables
+* Quality of life inprovements for adding equipments and spells (expecially when updating characters from previous versions)
+* Tiny improvement to search engine
+* Changed size modifier to carry capacity calculation to be manual for cases like firbolg's and goliath's powerful build trait.
+* Bug fixes
+
+#### 2.4.3
+
+* Fixed a minor bug when linking spells on items
+* Included search field on library
+* Improvements to search engine
+
+#### 2.4.2
+
+* huge performance improvements
+* minor design and UI improvements
+* minor bug fixes
+* Manage Party window now shows items
+* Changed some macros to facilitate creation of new classes, races and backgrounds, including Templates to use as a framework.
+* option to export and import the entire compendium
+* added help link on the notebook, with exemples of markdown syntax
+
+#### 2.4.1
+
+* minor bug fixes and design improvements
+* Added macro on the Compendium to update inventory and spellbook from characters and imported compendiums
+* Added option to pre-load dice sounds on startup.
+
+#### 2.4
+
+* Feats, additional feats, spells, equipments and bestiary are now on a compendium library, spells are not sorted by level anymore
+* weight now tracks coins
+* You can click on Other Proficiencies to make skill checks using tools, languages and everything else there
+* Hit Dice now can be rolled all at once instead of one by one.
+* Added book source tags and source management
+* Added image assets to bestiary, to use the resources must be loaded
+* Added sounds to dice rolls
+* Share now can be displayed to a single player or everyone
+* Added options to allow or limit player access to editing, sharing, closing shared, bestiary, identify equipment. These options are under player permissions
+* Changed Markdown sintax for internal links to make it easier to use
+
+#### 2.3.1
+
+* minor bug fixes and quality of life improvements
+
+#### 2.3
+
+* Added a Library window with organized content  including Classes and Subclasses, Races, Backgrounds, Equipment, Class Spells, Feats, Notebooks and Rollable Tables
+
+#### 2.2
+
+* Added option to apply damage/heal clicking on the result, and now hidden results can be shared (and fudged!)
+* Added option to select a spell slot for higher level casting
+* Design improvements.
+
+#### 2.1
+
+* Added a window interface for spells, equipment table and rollable tables.
+* Bug fixes and design improvements.
+
+#### 2.0
+
+* Complete rework on the conversion from Markdown to HTML, because of this, this notebook can only be used with the new 5e Framework.
+* Complete rework on how the data is stored, now it will present less bugs.
+* Now the notebook has it's own editor window.
+* Changes to the custom markdown syntax, now tables can have alignment, and links can open items, spells, features and even statblocks inside the framework.
+* You can share a page with the players on a shared frame.
+* You can make a link to other notebook pages as well.
+
+#### 1.22.3
+
+* Slightly changed how the index is organized
+* Fixed errors you get when naming macros with parentheses or commas
+* Added a Loading window to have some feedback when loading macros.
+
+#### 1.22.2
+
+* Fixed how hyphens inside tables converted to empty lists
+* Replaced Cyberpunk css theme with Github
+
+#### 1.22.1
+
+* Fixed titles showing multiple times when using more than 1 top level heading in the same macro
+
+#### 1.22
+
+* The index now searches headings 1 and 2 instead of looking for macros and groups
+* groups now separate the index in parts similar to groups
+* Minor quality of life changes
+* Minor bugfixes
+
+#### 1.21
+
+* Added support to store data in other Lib:Tokens and use one single Notebook token
+* New interface for options
+* 4 new built in themes, MapTool, MT Dark, D&D and Cyberpunk
+
+#### 1.2
+
+* Added a Dice calculator that is now the default dice roller
+* Added support to one level of nested lists and blockquotes
+* Added support for alt text on images
+* Added a new type of code block that ignores formatting and a in line option to do the same
+* Added support for MapTool functions
+* Improvements to HTML
+
+#### 1.11
+
+* Added option to close shared content
+* Added Import/Export options
+* Minor bugfixes
+
+#### 1.1
+
+* Changed how sharing works
+* Added option to share Handout images
+* Minor bugfixes
