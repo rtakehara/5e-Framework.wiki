@@ -10,6 +10,8 @@ To use it, you just need MapTool installed and open the Framework with it, if yo
 
 For legal reasons, only SRD content is available, you can create your own and share with your friends on your own, or find a way to import from D&D beyond or some other resource that you own.
 
+To import new content that you got somehow, open the JSON file and copy it's content, then in the framework, open the **DM Menu** (F12) and go to the **Settings**, click Import Compendium and paste that content there. It will merge the current content with the new one, if it find duplicates, the new ones will override the old ones.
+
 ### Sometimes when I roll dice the roll works but I get a bunch of text.
 
 That's not a question. If you mean the following:
