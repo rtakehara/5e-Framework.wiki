@@ -1,0 +1,1 @@
+GM Macros, Campaign Macros, Elevation, range and Light
