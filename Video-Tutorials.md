@@ -1,15 +1,15 @@
 # Framework Specific
 
-![](https://img.youtube.com/vi/ve4jUajdD7g/mqdefault.jpg)  
+[![](https://img.youtube.com/vi/ve4jUajdD7g/mqdefault.jpg)](https://www.youtube.com/watch?v=ve4jUajdD7g)  
 [MapTool D&D 5e Framework 2.4.4 Tutorial](https://www.youtube.com/watch?v=ve4jUajdD7g) (2:06:33)
 
-![](https://img.youtube.com/vi/U-iQyKN2G08/mqdefault.jpg)  
+[![](https://img.youtube.com/vi/U-iQyKN2G08/mqdefault.jpg)](https://youtu.be/U-iQyKN2G08)  
 [MapTool D&D 5e Framework 2.4 Tutorial](https://youtu.be/U-iQyKN2G08) (1:57:32)
 
-![](https://img.youtube.com/vi/5Tjg3HXnZpo/mqdefault.jpg)  
+[![](https://img.youtube.com/vi/5Tjg3HXnZpo/mqdefault.jpg)](https://www.youtube.com/watch?v=5Tjg3HXnZpo)  
 [MapTool D&D 5e Framework 2.0 Tutorial](https://www.youtube.com/watch?v=5Tjg3HXnZpo) (2:12:33)
 
 # MapTool in general
 
-![](https://img.youtube.com/vi/9rVo2Yj-xcw/mqdefault.jpg)  
+[![](https://img.youtube.com/vi/9rVo2Yj-xcw/mqdefault.jpg)](https://www.youtube.com/watch?v=9rVo2Yj-xcw&list=PLD4i-ngGs9thEXoHaxzRqD0b3zWcmpAOn)  
 [Maptool Tutorials by Thomas Chapman](https://www.youtube.com/watch?v=9rVo2Yj-xcw&list=PLD4i-ngGs9thEXoHaxzRqD0b3zWcmpAOn) (28 videos)
