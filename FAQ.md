@@ -3,6 +3,7 @@
   - [Sometimes when I roll dice the roll works but I get a bunch of text.](#sometimes-when-i-roll-dice-the-roll-works-but-i-get-a-bunch-of-text)
   - [Is it available in `insert language here`?](#is-it-available-in-insert-language-here)
   - [Can I help translating it to `insert language here`?](#can-i-help-translating-it-to-insert-language-here)
+  - [How can I Contribute?](#how-can-i-contribute)
   - [Does it work on Mobile?](#does-it-work-on-mobile)
   - [Does it Support Fog of War/Dynamic Lighting?](#does-it-support-fog-of-wardynamic-lighting)
   - [What are the advantages over Roll20?](#what-are-the-advantages-over-roll20)
@@ -38,6 +39,8 @@ No
 Not yet, you *could* translate on your own, but updating would be a pain so I do not recommend it, I need to figure out how to centralize all text used in the framework so language would be mostly unaffected by version.
 
 I know it's not the same thing, but you can translate the Monsters, Features and Additional Features, spells and items may break so some testing is required.
+
+### How can I Contribute?
 
 ### Does it work on Mobile?
 
