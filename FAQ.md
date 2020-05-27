@@ -7,7 +7,7 @@
   - [Does it Support Fog of War/Dynamic Lighting?](#does-it-support-fog-of-wardynamic-lighting)
   - [What are the advantages over Roll20?](#what-are-the-advantages-over-roll20)
   - [Does it have D&D Beyond integration?](#does-it-have-dd-beyond-integration)
-  - [Does support Pathfinder 2?](#does-support-pathfinder-2)
+  - [Does it support Pathfinder 2?](#does-it-support-pathfinder-2)
 
 ### How do I install 5e-Framework?
 
@@ -59,6 +59,6 @@ Some of these advantages are subjective to your expectations, use the tool best 
 
 No
 
-### Does support Pathfinder 2?
+### Does it support Pathfinder 2?
 
 There are Pathfinder 2 frameworks made by others, 5e Framework doesn't, its a D&D framework.
