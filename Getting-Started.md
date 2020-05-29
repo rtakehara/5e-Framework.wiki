@@ -23,7 +23,7 @@ To use this framework, you will need [MapTool](https://www.rptools.net/toolbox/m
 |**Search**|Opens the [Search](search-tool) Window|
 |**Set Pin**|Set Selected Token as [Pin](pin-tokens)|
 |**Compendium**|Opens the framework [Compendium](compendium)|
-|**Notebooks**|Opens the [Notebooks(notebooks) Menu|
+|**Notebooks**|Opens the [Notebooks](notebooks) Menu|
 |**Select Map**|Opens the alternative Select Map Menu|
 
 #### Player Menu
@@ -37,5 +37,5 @@ To use this framework, you will need [MapTool](https://www.rptools.net/toolbox/m
 |**Search**|Opens the [Search](search-tool) Window|
 |**Link Rules**|Posts a link to the rules on the chat|
 |**Compendium**|Opens the framework [Compendium](compendium)|
-|**Notebooks**|Opens the [Notebooks(notebooks) Menu|
+|**Notebooks**|Opens the [Notebooks](notebooks) Menu|
 |**Select Map**|Opens the alternative Select Map Menu|
