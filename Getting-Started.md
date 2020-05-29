@@ -8,7 +8,7 @@ To use this framework, you will need [MapTool](https://www.rptools.net/toolbox/m
 |---|:---:|---|
 |**Menu**|`F12`|Opens the Player Menu if you are a player or the GM Menu if you are a GM|
 |**Search**|`F11`|Opens the [Search](search-tool) Window|
-|**Notebooks**|`F10`|Opens the [Notebooks(notebooks) Menu|
+|**Notebooks**|`F10`|Opens the [Notebooks](notebooks) Menu|
 |**Select Map**|`F9`|Opens the alternative Select Map Menu|
 |**Compendium**|`F8`|Opens the framework [Compendium](compendium)|
 
