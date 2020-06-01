@@ -1,3 +1,23 @@
+#### 2.4.6
+
+* Updated to MapTool 1.7
+* Added overlays
+	* Mini Menu Overlay
+	* Selected Macros Overlay
+	* Initiative Overlay
+	* Shared Overlay
+* Design and minor quality of life improvements
+* Minor bug fixes
+
+#### 2.4.5
+
+* Added gameplay option to break initiative ties with Dexterity
+* Added support for proficiency on attribute checks
+* included all skill checks and saving throws on the statblock via an input window
+* Added custom attacks
+* Design and quality of life improvements
+* Minor bug fixes
+
 #### 2.4.4
 
 * Misspelling on class setup now doesn't break the class tables
