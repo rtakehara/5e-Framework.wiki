@@ -55,3 +55,12 @@ To use this framework, you will need [MapTool](https://www.rptools.net/toolbox/m
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Compendium.png)|**Compendium**|`F8`|Opens the framework [Compendium](compendium)|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**|`F10`|Opens the [Notebooks](notebooks) Menu|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F9`|Opens the alternative Select Map Menu|
+
+### GM Shortcuts
+
+|Hotkey|Description|
+|:---:|---|
+|`F2`|Hide/Show Token|
+|`F3`|Expose Fog of War|
+|`F4`|Reset Fog of War|
+|`F5`|Next Turn|
