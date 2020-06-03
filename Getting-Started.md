@@ -4,54 +4,54 @@ To use this framework, you will need [MapTool](https://www.rptools.net/toolbox/m
 
 #### Mini Menu
 
-|Icon|Macro|Description|
-|:---:|---|---|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Arrow.png)|**Menu**|Toggles the Mini Menu on and off|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Compendium.png)|**Compendium**|Opens the framework [Compendium](compendium)|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**|Opens the [Notebooks](notebooks) Menu|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Party.png)|**Manage Party**|Opens the [Manage Party](manage-party) Window|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/PC.png)|**Player Menu**|Opens the [Player Menu](Getting-Started#player-menu)|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Settings.png)|**GM Menu**|Opens the [GM Menu](Getting-Started#gm-menu)|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Initiative.png)|**Initiative**|Opens the [Initiative Overlay](initiative)|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|Opens the alternative Select Map menu|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Help.png)|**Help**|Opens the 5e Framework [Wiki](home)|
+|Icon|Macro|Hotkey|Description|
+|:---:|---|:---:|---|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Arrow.png)|**Mini Menu**||Toggles the Mini Menu on and off|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Compendium.png)|**Compendium**|`F8`|Opens the framework [Compendium](compendium)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**|`F10`|Opens the [Notebooks](notebooks) Menu|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Party.png)|**Manage Party**||Opens the [Manage Party](manage-party) Window|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/PC.png)|**Player Menu**|`F12` (Player)|Opens the [Player Menu](Getting-Started#player-menu)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Settings.png)|**GM Menu**|`F12` (GM)|Opens the [GM Menu](Getting-Started#gm-menu)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Initiative.png)|**Initiative**||Opens the [Initiative Overlay](initiative)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F5`|Opens the alternative Select Map menu|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Help.png)|**Help**||Opens the 5e Framework [Wiki](home)|
 
 
 #### Campaign Window
 
-|Macro|Hotkey|Description|
-|---|:---:|---|
-|**Menu**|`F12`|Opens the [Player Menu](Getting-Started#player-menu) if you are a player or the [GM Menu](Getting-Started#gm-menu) if you are a GM|
-|**Search**|`F11`|Opens the [Search](search-tool) Window|
-|**Notebooks**|`F10`|Opens the [Notebooks](notebooks) Menu|
-|**Select Map**|`F9`|Opens the alternative Select Map Menu|
-|**Compendium**|`F8`|Opens the framework [Compendium](compendium)|
-|**Share Image**|`Shift+F1`|Shares Selected Token Image, Portrait or Handout|
+|Icon|Macro|Hotkey|Description|
+|:---:|---|:---:|---|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Menu.png)|**Menu**|`F12`|Opens the [Player Menu](Getting-Started#player-menu) if you are a player or the [GM Menu](Getting-Started#gm-menu) if you are a GM|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Search.png)|**Search**|`F11`|Opens the [Search](search-tool) Window|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**|`F10`|Opens the [Notebooks](notebooks) Menu|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F9`|Opens the alternative Select Map Menu|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Compendium.png)|**Compendium**|`F8`|Opens the framework [Compendium](compendium)|
+||**Share Image**|`Shift+F1`|Shares Selected Token Image, Portrait or Handout|
 
 #### GM Menu
 
-|Option|Description|
-|---|---|
-|**Party**|Opens the [Manage Party](manage-party) Window|
-|**Player Menu**|Opens the [Player Menu](Getting-Started#player-menu)|
-|**Settings**|Opens the [Settings](settings) Window|
-|**Set NPC**|Set Selected Token as [NPC](npc-tokens)|
-|**Search**|Opens the [Search](search-tool) Window|
-|**Set Pin**|Set Selected Token as [Pin](pin-tokens)|
-|**Compendium**|Opens the framework [Compendium](compendium)|
-|**Notebooks**|Opens the [Notebooks](notebooks) Menu|
-|**Select Map**|Opens the alternative Select Map Menu|
+|Icon|Option|Hotkey|Description|
+|:---:|---|:---:|---|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Party.png)|**Party**||Opens the [Manage Party](manage-party) Window|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/PC.png)|**Player Menu**||Opens the [Player Menu](Getting-Started#player-menu)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Settings.png)|**Settings**||Opens the [Settings](settings) Window|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/NPC.png)|**Set NPC**||Set Selected Token as [NPC](npc-tokens)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Search.png)|**Search**|`F11`|Opens the [Search](search-tool) Window|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Pin.png)|**Set Pin**||Set Selected Token as [Pin](pin-tokens)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Compendium.png)|**Compendium**|`F8`|Opens the framework [Compendium](compendium)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**|`F10`|Opens the [Notebooks](notebooks) Menu|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F9`|Opens the alternative Select Map Menu|
 
 #### Player Menu
 
-|Option|Description|
-|---|---|
-|**New PC**|Set Selected Token as [PC](pc-tokens)|
-|**1st Level**|Opens the [Character Creation Wizard](character-creation)|
-|**Level Up**|Opens the [Level Up Wizard](character-creation)|
-|**Roll Dice**|Opens a custom [dice roll](dice-roller) input window|
-|**Search**|Opens the [Search](search-tool) Window|
-|**Link Rules**|Posts a link to the rules on the chat|
-|**Compendium**|Opens the framework [Compendium](compendium)|
-|**Notebooks**|Opens the [Notebooks](notebooks) Menu|
-|**Select Map**|Opens the alternative Select Map Menu|
+|Icon|Option|Hotkey|Description|
+|:---:|---|:---:|---|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/New%20PC.png)|**New PC**||Set Selected Token as [PC](pc-tokens)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Wizard.png)|**1st Level**||Opens the [Character Creation Wizard](character-creation)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/levelUp.png)|**Level Up**||Opens the [Level Up Wizard](character-creation)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Dice.png)|**Roll Dice**||Opens a custom [dice roll](dice-roller) input window|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Search.png)|**Search**|`F11`|Opens the [Search](search-tool) Window|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Rules.png)|**Link Rules**||Posts a link to the rules on the chat|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Compendium.png)|**Compendium**|`F8`|Opens the framework [Compendium](compendium)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**|`F10`|Opens the [Notebooks](notebooks) Menu|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F9`|Opens the alternative Select Map Menu|
