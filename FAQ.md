@@ -1,6 +1,5 @@
   - [How do I install 5e-Framework?](#how-do-i-install-5e-framework)
   - [Were I can get more Monsters, Spells and Character Options?](#were-i-can-get-more-monsters-spells-and-character-options)
-  - [Sometimes when I roll dice the roll works but I get a bunch of text.](#sometimes-when-i-roll-dice-the-roll-works-but-i-get-a-bunch-of-text)
   - [How can I Contribute?](#how-can-i-contribute)
   - [Is it available in `insert language here`?](#is-it-available-in-insert-language-here)
   - [Can I help translating it to `insert language here`?](#can-i-help-translating-it-to-insert-language-here)
@@ -22,13 +21,9 @@ For legal reasons, only SRD content is available, you can create your own and sh
 
 To import new content that you got somehow, open the JSON file and copy it's content, then in the framework, open the **DM Menu** (F12) and go to the **Settings**, click Import Compendium and paste that content there. It will merge the current content with the new one, if it find duplicates, the new ones will override the old ones.
 
-### Sometimes when I roll dice the roll works but I get a bunch of text.
+### I am getting a `"Error executing "switchToken": the token name or id "" is unknown.` message.
 
-That's not a question. If you mean the following:
-
-`« if(matches(text,"Initiative.*")==1,macroLink("[Set initiative]","Set Initiative@Lib:Character","","tokenName="+tokenName+";value="+formulaNormal),"") =  » « if(matches(text,"Initiative.*")==1,macroLink("[Adv]","Set Initiative@Lib:Character","","tokenName="+tokenName+";value="+adv),"") =  » « if(matches(text,"Initiative.*")==1,macroLink("[Dis]","Set Initiative@Lib:Character","","tokenName="+tokenName+";value="+dis),"") =  » « if(matches(text,"Initiative.*")==1 && output!="all"," ","") =  »`
-
-This is a maptool option that expands hidden GM text, go to **Edit>Preferences...** and under **Chat**, check **Use ToolTips for Inline Rolls** to get rid of it.
+That's not a question. To use your character sheet, you must be in the same map as it's token, if you opened the character sheet then moved to another map, the sheet will not find the token and will give you this error. You can either move your token with you or go back to the map you was before.
 
 ### How can I Contribute?
 
