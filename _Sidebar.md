@@ -1,6 +1,6 @@
 ### [Home](Home)
 
-- **[Getting Started](Getting-Started)**
+
 
 **Tools**
 
@@ -18,6 +18,7 @@
 
 **Help**
 
+- **[Interface](interface)**
 - **[Video Tutorials](Video-Tutorials)**
 - **[FAQ](FAQ)**
 - [Markdown](Markdown)
