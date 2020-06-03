@@ -1,1 +1,1 @@
-how it works
+The Compendium displays organized content loaded into the framework
