@@ -1,8 +1,10 @@
-To use this framework, you will need [MapTool](https://www.rptools.net/toolbox/maptool/) and the [5e Framework](https://github.com/rtakehara/5e-Framework) campaign file.
+# Suggested Layout
 
-### Menus
+You can customize MapTool interface any way you prefer, as a starting point, you can use as suggested below.
 
-#### Mini Menu
+## Menus
+
+### Mini Menu
 
 |Icon|Macro|Hotkey|Description|
 |:---:|---|:---:|---|
@@ -17,7 +19,7 @@ To use this framework, you will need [MapTool](https://www.rptools.net/toolbox/m
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Help.png)|**Help**||Opens the 5e Framework [Wiki](home)|
 
 
-#### Campaign Window
+### Campaign Window
 
 |Icon|Macro|Hotkey|Description|
 |:---:|---|:---:|---|
@@ -28,7 +30,7 @@ To use this framework, you will need [MapTool](https://www.rptools.net/toolbox/m
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Compendium.png)|**Compendium**|`F8`|Opens the framework [Compendium](compendium)|
 ||**Share Image**|`Shift+F1`|Shares Selected Token Image, Portrait or Handout|
 
-#### GM Menu
+### GM Menu
 
 |Icon|Option|Hotkey|Description|
 |:---:|---|:---:|---|
@@ -42,7 +44,7 @@ To use this framework, you will need [MapTool](https://www.rptools.net/toolbox/m
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**|`F10`|Opens the [Notebooks](notebooks) Menu|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F9`|Opens the alternative Select Map Menu|
 
-#### Player Menu
+### Player Menu
 
 |Icon|Option|Hotkey|Description|
 |:---:|---|:---:|---|
@@ -56,7 +58,14 @@ To use this framework, you will need [MapTool](https://www.rptools.net/toolbox/m
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**|`F10`|Opens the [Notebooks](notebooks) Menu|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F9`|Opens the alternative Select Map Menu|
 
-### GM Shortcuts
+# Shortcuts
+
+## General Shortcuts
+
+|Hotkey|Description|
+|:---:|---|
+
+## GM Shortcuts
 
 |Hotkey|Description|
 |:---:|---|
@@ -64,3 +73,8 @@ To use this framework, you will need [MapTool](https://www.rptools.net/toolbox/m
 |`F3`|Expose Fog of War|
 |`F4`|Reset Fog of War|
 |`F5`|Next Turn|
+
+## Player Shortcuts
+
+|Hotkey|Description|
+|:---:|---|
