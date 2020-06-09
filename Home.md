@@ -6,7 +6,7 @@ A comprehensive 5th Edition Dungeons & Dragons Framework for MapTool with charac
 
 # Getting Started
 
-![screenshot](https://forums.rptools.net/download/file.php?id=10024)
+![screenshot](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Screenshot_Interface.png)
 
 # Community
 
