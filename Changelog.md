@@ -1,3 +1,13 @@
+#### 2.4.7
+
+* Improved initiative tracker design and customization
+* Auto set initiative now does a normal roll unless set differently
+* Option to hide grouped macros on selected token overlay
+* Moved Class Macros to Lib:Compendium
+* Overhaul on Conditions Input
+* Added Concentration state
+* Minor bug fixes
+
 #### 2.4.6
 
 * Updated to MapTool 1.7
