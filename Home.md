@@ -8,6 +8,34 @@ A comprehensive 5th Edition Dungeons & Dragons Framework for MapTool with charac
 
 ![screenshot](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Screenshot_Interface.png)
 
+## 1. Campaign Frame
+
+The campaign contains macros to open the most important menus and dice rolls, since the keyboard shortcuts will not register if no window is active, leave the campaign frame open at all times, even if retracted. Most campaign macros can be acessed from the Mini Menu Overlay.
+
+## 2. Statblock Frames
+
+Keep your character and monsters that you are using open and tabbed on one side of the screen.
+
+## 3. Chat and other frames
+
+Keep the Chat and optionally other frames like the Compendium, GM, Selected and Library frames tabbed on one side of the screen.
+
+## 4. Initiative Tracker Overlay
+
+The Initiative tracker replaces the default Initiative frame, simplifying and adding functionality.
+
+## 5. Statsheet
+
+The statsheet and portrait will display HP, AC, Passive checks and Elevation when you hover your mouse over a token.
+
+## 6. Mini Menu Overlay
+
+The Mini Menu can be toggled on and off, it displays links to useful menus, functions and features of the framework.
+
+## 7. Selected Overlay
+
+The selected overlay display the macros on the selected token. Grouped and Ungrouped macros can be hidden.
+
 # Community
 
 - [RP Tools Forum](https://forums.rptools.net/viewtopic.php?f=85&t=28435)
