@@ -1,7 +1,7 @@
   - [How do I install 5e-Framework?](#how-do-i-install-5e-framework)
   - [Were I can get more Monsters, Spells and Character Options?](#were-i-can-get-more-monsters-spells-and-character-options)
   - [I am getting a `"Error executing "switchToken": the token name or id "" is unknown.` message.](#i-am-getting-a-error-executing-switchtoken-the-token-name-or-id--is-unknown-message)
-  - [I making changes on my Character Sheet and sometimes rolls back to an older state.]()
+  - [I making changes on my Character Sheet and sometimes rolls back to an older state.](#i-making-changes-on-my-character-sheet-and-sometimes-rolls-back-to-an-older-state)
   - [How can I Contribute?](#how-can-i-contribute)
   - [Is it available in `insert language here`?](#is-it-available-in-insert-language-here)
   - [Can I help translating it to `insert language here`?](#can-i-help-translating-it-to-insert-language-here)
