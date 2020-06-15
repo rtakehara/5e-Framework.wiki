@@ -27,6 +27,8 @@ To import new content that you got somehow, open the JSON file and copy it's con
 
 That's not a question. To use your character sheet, you must be in the same map as it's token, if you opened the character sheet then moved to another map, the sheet will not find the token and will give you this error. You can either move your token with you or go back to the map you was before.
 
+If your character is on the current map and you still experience this problem, be sure the character token's name only contains letters and numbers, and refresh the character sheet and weapons.
+
 ### I making changes on my Character Sheet and sometimes rolls back to an older state.
 
 Not a question, if the changes don't take place immediately and you get an error message, be sure your token is present on the current map. Similarly, if the changes happened on another map, it's because the updated token is on that map, and the character sheet takes data from the current map.
