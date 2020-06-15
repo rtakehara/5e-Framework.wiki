@@ -1,6 +1,7 @@
   - [How do I install 5e-Framework?](#how-do-i-install-5e-framework)
   - [Were I can get more Monsters, Spells and Character Options?](#were-i-can-get-more-monsters-spells-and-character-options)
   - [I am getting a `"Error executing "switchToken": the token name or id "" is unknown.` message.](#i-am-getting-a-error-executing-switchtoken-the-token-name-or-id--is-unknown-message)
+  - [I making changes on my Character Sheet and sometimes rolls back to an older state.]()
   - [How can I Contribute?](#how-can-i-contribute)
   - [Is it available in `insert language here`?](#is-it-available-in-insert-language-here)
   - [Can I help translating it to `insert language here`?](#can-i-help-translating-it-to-insert-language-here)
@@ -25,6 +26,10 @@ To import new content that you got somehow, open the JSON file and copy it's con
 ### I am getting a `"Error executing "switchToken": the token name or id "" is unknown.` message.
 
 That's not a question. To use your character sheet, you must be in the same map as it's token, if you opened the character sheet then moved to another map, the sheet will not find the token and will give you this error. You can either move your token with you or go back to the map you was before.
+
+### I making changes on my Character Sheet and sometimes rolls back to an older state.
+
+Not a question, if the changes don't take place immediately and you get an error message, be sure your token is present on the current map. Similarly, if the changes happened on another map, it's because the updated token is on that map, and the character sheet takes data from the current map.
 
 ### How can I Contribute?
 
