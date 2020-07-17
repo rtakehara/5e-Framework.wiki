@@ -3,7 +3,10 @@
 * PCs are now set as Library tokens so changes are updated globally
 * PCs and Maps now are displayed on the Compendium and search results
 * Added option to create character without importing a token first from the Compendium
-* Refresh character now opens an input to choose what page to display
+* Refresh link (now renamed Load) character now opens an input to choose what page to display
+* New macros added to PC tokens
+    * Interact will send an instruction to nearby tokens in the Object layer that allow player interaction, for now it works on doors but more interactions can be customized
+    * Area Template will create a template token to aid spellcasters
 * Statblock can now Make a token
 * PC and NPC dice rolls now impersonate the token
 * Mass initiative for NPCs
