@@ -1,3 +1,23 @@
+#### 2.5
+
+* PCs are now set as Library tokens so changes are updated globally
+* PCs and Maps now are displayed on the Compendium and search results
+* Added option to create character without importing a token first from the Compendium
+* Refresh character now opens an input to choose what page to display
+* Statblock can now Make a token
+* PC and NPC dice rolls now impersonate the token
+* Mass initiative for NPCs
+* Added initiative button on the tracker overlay
+* Weather overlays on Map selector
+* Notebook Label Colors
+* Option to automatically detect and replace dice rolls
+* Various number fields now accept formulas
+* Added quick link to equipment quantity
+* Improvements to initiative overlay
+* Added Door automation for GM and Players
+* New icons, design and UX ajustments and improvements
+* small bugfixes
+
 #### 2.4.7
 
 * Improved initiative tracker design and customization
