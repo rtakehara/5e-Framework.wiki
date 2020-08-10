@@ -8,6 +8,7 @@
 - **[NPC Tokens](NPC-Tokens)**
 - **[Character Creation](Character-Creation)**
 - **[Compendium](Compendium)**
+- **[Bestiary](Bestiary)**
 - **[Notebooks](Notebooks)**
 - [Search Tool](Search-Tool)
 - [Dice Roller](Dice-Roller)
