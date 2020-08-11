@@ -14,9 +14,15 @@ The campaign window contains macros to open the most important menus and dice ro
 
 To ensure you have the campaign window open in MapTool, find the top row of menus in MapTool and select "Windows", or use the keyboard shortcut alt+w. In that menu, ensure that "Campaign" has a checkmark next to it. If there is no checkmark, click on "Campaign" and the window should show up within MapTool. 
 
-## 2. Statblock Frames
+## 2. Statblock Windows
 
-Keep your character and monsters that you are using open and tabbed on one side of the screen.
+Statblocks serve as a summary of stats for each monster and character. NPCs only have statblocks; PCs have a character sheet and more functionality built out (to be discussed later), but can see a summary of their stats and abilities in a statblock window as well. You can use the statblocks to keep your character and/or monster details open and tabbed on one side of the screen for easy access. 
+
+To open a statblock window for an already-created NPC or PC (creation covered elsewhere): 
+1. Click on the "Windows" menu at the top of MapTool. 
+2. Ensure that the "Selection" window is checked off, and if not, click on "Selection" to view that window. 
+3. Select the token that you wish to see a statblock for. 
+4. In the selection pane for that token, select the "Statblock" button to show the Statblock window. 
 
 ## 3. Chat and other frames
 
