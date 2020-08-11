@@ -8,9 +8,11 @@ A comprehensive 5th Edition Dungeons & Dragons Framework for MapTool with charac
 
 [![screenshot](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Screenshot_Interface.png)](https://raw.githubusercontent.com/rtakehara/5e-Framework/master/Resources/Wiki/Screenshot_Interface.png)
 
-## 1. Campaign Frame
+## 1. Campaign Window
 
-The campaign contains macros to open the most important menus and dice rolls, since the keyboard shortcuts will not register if no window is active, leave the campaign frame open at all times, even if retracted. Most campaign macros can be acessed from the Mini Menu Overlay.
+The campaign window contains macros to open the most important menus and dice rolls. The keyboard shortcuts will not register if the campaign window is inactive, so leave the campaign frame open at all times, even if retracted. Most campaign macros can be accessed from the Mini Menu Overlay.
+
+To ensure you have the campaign window open in MapTool, find the top row of menus in MapTool and select "Windows", or use the keyboard shortcut alt+w. In that menu, ensure that "Campaign" has a checkmark next to it. If there is no checkmark, click on "Campaign" and the window should show up within MapTool. 
 
 ## 2. Statblock Frames
 
