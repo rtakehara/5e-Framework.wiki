@@ -9,13 +9,14 @@ You can customize MapTool interface any way you prefer, as a starting point, you
 |Icon|Macro|Hotkey|Description|
 |:---:|---|:---:|---|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Arrow.png)|**Mini Menu**||Toggles the Mini Menu on and off|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Compendium.png)|**Compendium**|`F8`|Opens the framework [Compendium](compendium)|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**|`F10`|Opens the [Notebooks](notebooks) Menu|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Compendium.png)|**Compendium**|`F12`|Opens the framework [Compendium](compendium)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**||Opens the [Notebooks](notebooks) Menu|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/PC.png)|**Player Menu**|`F9` (Player)|Opens the [Player Menu](Interface#player-menu)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/GM.png)|**GM Menu**|`F9` (GM)|Opens the [GM Menu](Interface#gm-menu)|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Party.png)|**Manage Party**||Opens the [Manage Party](manage-party) Window|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/PC.png)|**Player Menu**|`F12` (Player)|Opens the [Player Menu](Interface#player-menu)|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/GM.png)|**GM Menu**|`F12` (GM)|Opens the [GM Menu](Interface#gm-menu)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Dice.png)|**Roll Dice**||Opens a custom [dice roll](dice-roller) input window|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Initiative.png)|**Initiative**||Opens the [Initiative Overlay](initiative)|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F5`|Opens the alternative Select Map menu|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F10`|Opens the alternative Select Map menu|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Help.png)|**Help**||Opens the 5e Framework [Wiki](home)|
 
 
@@ -23,12 +24,15 @@ You can customize MapTool interface any way you prefer, as a starting point, you
 
 |Icon|Macro|Hotkey|Description|
 |:---:|---|:---:|---|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Menu.png)|**Menu**|`F12`|Opens the [Player Menu](Interface#player-menu) if you are a player or the [GM Menu](Interface#gm-menu) if you are a GM|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Menu.png)|**Menu**|`F9`|Opens the [Player Menu](Interface#player-menu) if you are a player or the [GM Menu](Interface#gm-menu) if you are a GM|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F10`|Opens the alternative Select Map Menu|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Search.png)|**Search**|`F11`|Opens the [Search](search-tool) Window|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**|`F10`|Opens the [Notebooks](notebooks) Menu|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F9`|Opens the alternative Select Map Menu|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Compendium.png)|**Compendium**|`F8`|Opens the framework [Compendium](compendium)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Compendium.png)|**Compendium**|`F12`|Opens the framework [Compendium](compendium)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**||Opens the [Notebooks](notebooks) Menu|
 ||**Share Image**|`Shift+F1`|Shares Selected Token Image, Portrait or Handout|
+||**Load Overlays**||Refreshes the Mini Menu, Selected Token and Initiative overlays|
+||**Get Distance**||Opens a window with distance between two selected tokens|
+||**Conditions**|`F7`|Opens the conditions menu|
 
 ### GM Menu
 
@@ -38,11 +42,11 @@ You can customize MapTool interface any way you prefer, as a starting point, you
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/PC.png)|**Player Menu**||Opens the [Player Menu](Interface#player-menu)|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Settings.png)|**Settings**||Opens the [Settings](settings) Window|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/NPC.png)|**Set NPC**||Set Selected Token as [NPC](npc-tokens)|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Search.png)|**Search**|`F11`|Opens the [Search](search-tool) Window|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Distance.png)|**Distance**||Opens a window with distance between two selected tokens|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Pin.png)|**Set Pin**||Set Selected Token as [Pin](pin-tokens)|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Compendium.png)|**Compendium**|`F8`|Opens the framework [Compendium](compendium)|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**|`F10`|Opens the [Notebooks](notebooks) Menu|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F9`|Opens the alternative Select Map Menu|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Compendium.png)|**Compendium**|`F12`|Opens the framework [Compendium](compendium)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**||Opens the [Notebooks](notebooks) Menu|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F10`|Opens the alternative Select Map Menu|
 
 ### Player Menu
 
@@ -52,11 +56,11 @@ You can customize MapTool interface any way you prefer, as a starting point, you
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Wizard.png)|**1st Level**||Opens the [Character Creation Wizard](character-creation)|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/levelUp.png)|**Level Up**||Opens the [Level Up Wizard](character-creation)|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Dice.png)|**Roll Dice**||Opens a custom [dice roll](dice-roller) input window|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Search.png)|**Search**|`F11`|Opens the [Search](search-tool) Window|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Distance.png)|**Distance**||Opens a window with distance between two selected tokens|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Rules.png)|**Link Rules**||Posts a link to the rules on the chat|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Compendium.png)|**Compendium**|`F8`|Opens the framework [Compendium](compendium)|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**|`F10`|Opens the [Notebooks](notebooks) Menu|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F9`|Opens the alternative Select Map Menu|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Compendium.png)|**Compendium**|`F12`|Opens the framework [Compendium](compendium)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**||Opens the [Notebooks](notebooks) Menu|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F10`|Opens the alternative Select Map Menu|
 
 # Shortcuts
 
@@ -69,10 +73,13 @@ You can customize MapTool interface any way you prefer, as a starting point, you
 
 |Hotkey|Description|
 |:---:|---|
-|`F2`|Hide/Show Token|
+|`F2`|Hide/Show selected tokens|
 |`F3`|Expose Fog of War|
-|`F4`|Reset Fog of War|
+|`F4`|Center Players on Current View|
 |`F5`|Next Turn|
+|`F6`|Roll Initiative for selected tokens|
+|`F7`|Opens the conditions menu|
+|`F8`|Open manage party window|
 
 ## Player Shortcuts
 
