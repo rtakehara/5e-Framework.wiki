@@ -1,3 +1,16 @@
+#### 2.5.1
+
+* New Manage Encounter window
+* Character Creation Wizard now includes "Custom" fields for Race and Background
+    * classes added through the settings without a proper macro automation will display the custom race and background input
+* Improvements to the Interact Macro
+* changed Spell template and Light tokens to support interaction
+* tokens markdown doesn't use maps, they will open tokens in the current map
+* new maps and PC links included in markdown
+* Compendium now opens on start
+* Statblocks now display token Image
+* Design changes, quality of life improvements and Bug fixes
+
 #### 2.5
 
 * PCs are now set as Library tokens so changes are updated globally
