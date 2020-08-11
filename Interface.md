@@ -13,7 +13,7 @@ You can customize MapTool interface any way you prefer, as a starting point, you
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**|`F10`|Opens the [Notebooks](notebooks) Menu|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Party.png)|**Manage Party**||Opens the [Manage Party](manage-party) Window|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/PC.png)|**Player Menu**|`F12` (Player)|Opens the [Player Menu](Interface#player-menu)|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Settings.png)|**GM Menu**|`F12` (GM)|Opens the [GM Menu](Interface#gm-menu)|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/GM.png)|**GM Menu**|`F12` (GM)|Opens the [GM Menu](Interface#gm-menu)|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Initiative.png)|**Initiative**||Opens the [Initiative Overlay](initiative)|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F5`|Opens the alternative Select Map menu|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Help.png)|**Help**||Opens the 5e Framework [Wiki](home)|
