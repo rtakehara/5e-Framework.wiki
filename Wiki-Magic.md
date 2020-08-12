@@ -43,14 +43,27 @@ Could use some images and [Creating New Content](Character-Creation#creating-new
 ### [Compendium](compendium)
 
 The page has just a basic explanation of what the compendium is.
+- How does it work? 
+- What can I find in the compendium? 
+- How can I add things to the compendium? 
 
 ### [Bestiary](bestiary)
 
-The page doesn't even exist
+We need to create this page and include:
+- What is the bestiary and why is it important? 
+- What can someone use the bestiary for? 
+- How can a GM add NPC stats to an existing bestiary without using a JSON file? 
+- Does the JSON file need to have anything in particular to be able to be imported to add to the bestiary? 
 
 ### [Notebooks](notebooks)
 
 Just basic explanation and a link.
+- What is a notebook? 
+- What can notebooks be used for?
+- Why would someone want to use a notebook? 
+- How can someone create a new notebook? 
+- How can someone edit an existing notebook? 
+- Should a GM or player modify an existing notebook that they did not create? 
 
 ### [Dice Roller](dice-roller)
 
@@ -71,7 +84,11 @@ Needs:
 
 ### [Other Macros](other-macros)
 
-Just a basic explanation.
+Just a basic explanation. Here are some questions (in no particular order):
+- Does version 2.5 support any type of particular macro creation outside of the usual MapTools functionality? 
+- What is a macro? 
+- When should someone change a macro? 
+- What happens if you change a Framework macro and it breaks? 
 
 ### [Settings](settings)
 
