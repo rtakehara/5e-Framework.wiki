@@ -1,5 +1,7 @@
 Should we add the following? 
 - Details on how to update from a previous version of the software (in this case, a 2.4.X to 2.5.X)
+- Details on how to use the 5e Framework initiative tool, and what happens if someone manually changes their initiative (i.e. that you need to hit refresh to include them or change their number, what if an PC and NPC have the same initiative, what if a PC is using the MapTool initiative tool but the GM is using the 5e Framework one, etc) 
+
 
 The following articles need more info.
 
@@ -8,6 +10,7 @@ The following articles need more info.
 Needs:
 - Updated image
 - Slightly more information on the entries to confirm the purpose of each window/panel
+- Obvious links to MapTool's wiki or instructions to help with things that can be achieved through the base software platform
 
 ### [PC Tokens](pc-tokens)
 
@@ -15,10 +18,11 @@ Needs:
 - Images
 - Section on how to create a PC in 2.5
 - When creating a PC, how do tokens interact with the library token? 
-- When creating a PC, does that have to be on a specific map? 
-- Section on how to use/edit character sheet tool
+- When creating a PC, does the library token have to be on a specific map? 
+- Can you have multiple of the same PC token on different maps, or does that cause problems? 
+- Section on how to use/edit character sheet tool, Statblock, description, and spellcasting buttons
 - Updated information that reflects current version of framework
-- Obvious links to MapTool's wiki or instructions to help with things that can be achieved through the base software platform
+- How to use buttons for light, spell area effect, initiative, etc. 
 
 ### [NPC Tokens](npc-tokens)
 
@@ -33,6 +37,8 @@ Need images, also, suggestions for future content in this section:
 ### [Character Creation](character-creation)
 
 Could use some images and [Creating New Content](Character-Creation#creating-new-content) is incomplete
+- How do you use the PC creation wizard?
+- How do you add classes/feats/etc to the creation wizard? 
 
 ### [Compendium](compendium)
 
@@ -48,7 +54,9 @@ Just basic explanation and a link.
 
 ### [Dice Roller](dice-roller)
 
-just a basic explanation, and I think it's wrong...
+Needs:
+- Updated and corrected explanation
+- How to use dice roller to roll outside of a character sheet
 
 ### [Pin Tokens](pin-tokens)
 
@@ -56,7 +64,10 @@ Could use a couple images.
 
 ### [Manage Party](manage-party)
 
-Could use more details and images.
+Needs: 
+- More details and images.
+- What is the core purpose of the Manage Party tool? 
+- What can the GM do in the Manage Party tool? 
 
 ### [Other Macros](other-macros)
 
