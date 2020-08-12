@@ -1,1 +1,1 @@
-Needs [Wiki Magic](https://tvtropes.org/pmwiki/pmwiki.php/Main/WikiMagic)
+Is this article incomplete? You can help [improving it](wiki-magic)!
