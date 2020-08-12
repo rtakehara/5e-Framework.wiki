@@ -1,5 +1,9 @@
 The following articles need more info.
 
+### [Home](wiki)
+
+Some entries are too simple, and an updated image is welcome.
+
 ### [PC Tokens](pc-tokens)
 
 Needs images, more details and updated information.
