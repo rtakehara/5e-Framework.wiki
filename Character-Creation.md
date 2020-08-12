@@ -12,7 +12,7 @@ If the framework doesn't include certain races and backgrounds, you can select *
 
 ## Using the Compendium
 
-To use the [compendium](compendium)to create a character, make a new PC token by clicking on **New Character** on the [Compendium](compendium) and leaving the "Launch setup wizard" unchecked on the input window or dragging and dropping a token from your computer and clicking **New PC**.
+To use the [compendium](compendium) to create a character, make a new PC token by clicking on **New Character** on the [Compendium](compendium) and leaving the "Launch setup wizard" unchecked on the input window or dragging and dropping a token from your computer and clicking **New PC**.
 
 Then, from the [compendium](compendium), open the chosen Race, Background and Class and click the **Move** link and select your token to add each feature.
 
