@@ -57,3 +57,7 @@ Some of this content is outdated and/or missing. Could use some images, or not, 
 ### [Interface](interface)
 
 The [Suggested Layout](interface#suggested-layout) requires a little explanation and screenshots,[Menus](interface#menus) could use some text, or not, who knows, and [Shortcuts](interface#shortcuts) are incomplete, they should include MapTool shortcuts, not only Framework ones.
+
+---
+
+This page is named after [TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/Main/WikiMagic)
