@@ -29,4 +29,4 @@
 
 **Metawiki**
 
-- **[Needs Wiki Magic](wiki-magic)**
+- [Needs Wiki Magic](wiki-magic)
