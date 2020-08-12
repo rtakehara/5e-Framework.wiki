@@ -68,6 +68,7 @@ You can customize MapTool interface any way you prefer, as a starting point, you
 
 |Hotkey|Description|
 |:---:|---|
+|`F7`|Opens the conditions menu|
 
 ## GM Shortcuts
 
@@ -78,7 +79,6 @@ You can customize MapTool interface any way you prefer, as a starting point, you
 |`F4`|Center Players on Current View|
 |`F5`|Next Turn|
 |`F6`|Roll Initiative for selected tokens|
-|`F7`|Opens the conditions menu|
 |`F8`|Open manage party window|
 
 ## Player Shortcuts
