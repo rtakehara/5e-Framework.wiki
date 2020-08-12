@@ -17,6 +17,10 @@
 - [Other Macros](Other-Macros)
 - [Settings](Settings)
 
+**Metawiki**
+
+- **[Needs Wiki Magic](wiki-magic)**
+
 **Help**
 
 - **[Interface](interface)**
