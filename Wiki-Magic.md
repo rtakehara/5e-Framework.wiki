@@ -60,4 +60,4 @@ The [Suggested Layout](interface#suggested-layout) requires a little explanation
 
 ---
 
-This page is named after [TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/Main/WikiMagic)
+This page is named after the [TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/Main/WikiMagic) page of same name.
