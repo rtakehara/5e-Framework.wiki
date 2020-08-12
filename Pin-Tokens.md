@@ -1,18 +1,18 @@
 Pin tokens store notes about an encounter, including money, items, XP and enemies.
 
-### Pin Notes
+## Pin Notes
 
 You can access the Pin notes by clicking on the **Notes** macro on that pin, or opening the **Manage Party**, selecting "Pin" and on the "Select Pin" dropdown list, select the desired pin and click **Load**.
 
 To edit the pin notes, you can click on **GM Notes**. The field accepts [markdown](markdown) text, so you can link text to [Notebooks](notebooks), spells, monsters and other pins.
 
-### Experience, Items and Treasure
+## Experience, Items and Treasure
 
 On the **Pin Notes** window, you can click **Experience Points** to add a value of XP to distribute, **Treasure** to add currency to share, and **Items** To add equipment.
 
 You can then open the **Party** window to distribute XP and Treasure by clicking **Ditribute XP** and **Distribute Treasure**, Items will show up on the bottom of the window and you can click **Move** to manually share them with each player.
 
-### Encounter
+## Encounter
 
 From the **Encounter** window, you can select NPCs placed on the same map and click **Add**, select a pin to associate with that encounter and click **Save** to save that encounter.
 
