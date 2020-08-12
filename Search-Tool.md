@@ -2,6 +2,7 @@ Open the search tool by clicking the magnifying glass or pressing the hotkey `F1
 
 So far, you can search for:
 
+- Player Characters
 - Classes
 - Subclasses
 - Class Spell Lists
@@ -12,6 +13,7 @@ So far, you can search for:
 - Monsters and NPCs
 - Notebooks
 - Notebook Chapters
+- Maps
 - Image Tokens
 
 The search results can be opened and placed in characters, on the map or shared to players.
