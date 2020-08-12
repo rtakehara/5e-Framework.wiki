@@ -2,7 +2,7 @@ The following articles need more info.
 
 ### [Home](home)
 
-Some entries are too simple, and an updated image is welcome.
+Some entries are too simple (or maybe they should be simple?), and an updated image is welcome.
 
 ### [PC Tokens](pc-tokens)
 
