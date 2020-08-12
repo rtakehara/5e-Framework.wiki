@@ -17,10 +17,6 @@
 - [Other Macros](Other-Macros)
 - [Settings](Settings)
 
-**Metawiki**
-
-- **[Needs Wiki Magic](wiki-magic)**
-
 **Help**
 
 - **[Interface](interface)**
@@ -30,3 +26,7 @@
 - [Troubleshooting](Troubleshooting)
 - [Changelog](Changelog)
 - [MapTool](MapTool)
+
+**Metawiki**
+
+- **[Needs Wiki Magic](wiki-magic)**
