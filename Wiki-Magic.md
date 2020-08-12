@@ -1,6 +1,6 @@
 The following articles need more info.
 
-### [Home](wiki)
+### [Home](home)
 
 Some entries are too simple, and an updated image is welcome.
 
