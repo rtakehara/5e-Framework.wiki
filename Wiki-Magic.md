@@ -1,12 +1,24 @@
+Should we add the following? 
+- Details on how to update from a previous version of the software (in this case, a 2.4.X to 2.5.X)
+
 The following articles need more info.
 
 ### [Home](home)
 
-Some entries are too simple (or maybe they should be simple?), and an updated image is welcome.
+Needs:
+- Updated image
+- Slightly more information on the entries to confirm the purpose of each window/panel
 
 ### [PC Tokens](pc-tokens)
 
-Needs images, more details and updated information.
+Needs:
+- Images
+- Section on how to create a PC in 2.5
+- When creating a PC, how do tokens interact with the library token? 
+- When creating a PC, does that have to be on a specific map? 
+- Section on how to use/edit character sheet tool
+- Updated information that reflects current version of framework
+- Obvious links to MapTool's wiki or instructions to help with things that can be achieved through the base software platform
 
 ### [NPC Tokens](npc-tokens)
 
