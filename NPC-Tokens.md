@@ -27,14 +27,4 @@ To assign a token as an NPC:
 
 To see if it worked, select the NPC token you just created and check if a dark red Statblock button appears in the selection pane. 
 
-Clicking on the Statblock button will show the stats for the creature you just created. If you selected "Add New," the Statblock will be empty and you will need to fill that out manually to create a new beast/monster for the Bestiary. 
-
-
-***
-Suggestions for future content in this section: 
-- Using NPC statblocks - how do you roll from it? What if the NPC has another type of weapon that isn't in the default statblock? 
-- Modifying NPC statblocks (and what that does to the Bestiary entry) 
-- Rolling for/editing HP
-- Adding damage/healing to an NPC
-- Creating a new bestiary entry via statblock creation if the user selected "Add New" 
-- Toggling NPC visibility to PCs in 2.5 vs unmodified MapTool (may be duplicated in another section) 
+Clicking on the Statblock button will show the stats for the creature you just created. If you selected "Add New," the Statblock will be empty and you will need to fill that out manually to create a new beast/monster for the Bestiary.
