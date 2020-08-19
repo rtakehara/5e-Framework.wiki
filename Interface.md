@@ -78,7 +78,7 @@ You can customize MapTool interface any way you prefer, as a starting point, you
 |`F3`|Expose Fog of War|
 |`F4`|Center Players on Current View|
 |`F5`|Next Turn|
-|`F6`|Roll Initiative for selected tokens|
+|`F6`|Request rolls from selected tokens|
 |`F8`|Open manage party window|
 
 ## Player Shortcuts
