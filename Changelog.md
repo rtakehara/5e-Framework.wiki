@@ -1,3 +1,16 @@
+#### 2.5.2
+
+* New tool to request specific dice rolls
+* Lots of improvements to spell slot and ammunition tracking
+* Improvements to NPC settings, skill checks and saving throws
+* New setting to automatically roll and apply random NPC Hit Points
+* Equipments now detect if an item is magical and puts on a separate table
+* Setting to allow players to view magic items
+* Pins now log item, currency and XP distribution
+* Various design improvements to overlays
+* Small bugfixes and visual changes
+* Quality of life improvements
+
 #### 2.5.1
 
 * New Manage Encounter window
