@@ -12,7 +12,7 @@ On the **Pin Notes** window, you can click **Experience Points** to add a value 
 
 You can then open the **Party** window to distribute XP and Treasure by clicking **Ditribute XP** and **Distribute Treasure**, Items will show up on the bottom of the window and you can click **Move** to manually share them with each player.
 
-![Image of Pin Notes Window](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Pin%20Notes.png)
+![Image of the Pin Notes window](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Pin%20Notes.png)
 
 ## Encounter
 
@@ -26,4 +26,4 @@ From the NPC list, you can click the names to open that NPC's Statblock, the HP 
 
 Finally, the **Total** line will show the total HP of all NPCs, and Challenge Rating and Experience Points. You can use these values as a guide to balance difficulty and copy the value to the **Experience Points** field on the **Pin** window.
 
-![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Encounter.png)
+![Image of the Encounter window](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Encounter.png)
