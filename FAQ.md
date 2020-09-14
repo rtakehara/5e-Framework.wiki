@@ -1,4 +1,5 @@
   - [How do I install 5e-Framework?](#how-do-i-install-5e-framework)
+  - [How do I update the Framework?](#how-do-i-update-the-framework)
   - [Were I can get more Monsters, Spells and Character Options?](#were-i-can-get-more-monsters-spells-and-character-options)
   - [I am getting a `"Error executing "switchToken": the token name or id "" is unknown.` message.](#i-am-getting-a-error-executing-switchtoken-the-token-name-or-id--is-unknown-message)
   - [I making changes on my Character Sheet and sometimes rolls back to an older state.](#i-making-changes-on-my-character-sheet-and-sometimes-rolls-back-to-an-older-state)
@@ -16,6 +17,24 @@
 You don't install it, a framework is just a campaign file for MapTool with a lot of code that makes the interface between an RPG and MapTool easier, like character sheets, dice rolls. you just open it and create your own stuff.
 
 To use it, you just need MapTool installed and open the Framework with it, if you already have content, you can drag and drop images for maps and handouts, and copy and paste text and edit it.
+
+### How do I update the Framework?
+
+Most versions will work fine with the following steps:
+
+1. Open the newest version of the Framework
+2. Go to the map ""**00.GM**"" and export it in **Map>Export Map ...**
+3. Open your current campaign and on the **GM Menu**, open the "**Settings**"
+4. Go to "**Export Compendium**" and choose a destination path.
+5. Save the ""**Lib:Compendium**"" by left clicking and choosing "**Save ...**"
+6. Remove the current ""**00.GM**"" on **Map>Delete ...**
+7. Import the new ""**00.GM**"" in **Map>Import Map ...**
+8. On the **GM Menu**, open the "**Settings**"
+9. Open the Exported Compendium from step 6 and copy all its content with **select all** (Ctrl+A) and **copy** (Ctrl+C)
+10. Go to "**Import Compendium**" and **paste** (Ctrl+V) the content from last step
+11. Delete the existing ""**Lib:Compendium**"" and replace it with the one saved on step 5
+
+If these steps fail, try exporting the Campaign and GM macros, and the Campaign Properties. If that also keeps failing, do the oposite, **Export** your Compendium, Lib:Compendium and all other maps **except 00.DM**, open the newest Framework version and **import everything**.
 
 ### Were I can get more Monsters, Spells and Character Options?
 
