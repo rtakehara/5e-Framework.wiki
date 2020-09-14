@@ -1,5 +1,6 @@
 Should we add the following? 
 - Details on how to update from a previous version of the software (in this case, a 2.4.X to 2.5.X)
+    - I added general guidelines to the FAQ but maybe I should add a more in depth guide on it's own page?
 - Details on how to use the 5e Framework initiative tool, and what happens if someone manually changes their initiative (i.e. that you need to hit refresh to include them or change their number, what if an PC and NPC have the same initiative, what if a PC is using the MapTool initiative tool but the GM is using the 5e Framework one, etc) 
 
 
