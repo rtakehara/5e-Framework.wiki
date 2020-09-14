@@ -23,18 +23,16 @@ To use it, you just need MapTool installed and open the Framework with it, if yo
 Most versions will work fine with the following steps:
 
 1. Open the newest version of the Framework
-2. Go to the map ""**00.GM**"" and export it in **Map>Export Map ...**
+2. Go to the map "**00.GM**" and export it in **Map>Export Map ...**
 3. Open your current campaign and on the **GM Menu**, open the "**Settings**"
 4. Go to "**Export Compendium**" and choose a destination path.
-5. Save the ""**Lib:Compendium**"" by left clicking and choosing "**Save ...**"
-6. Remove the current ""**00.GM**"" on **Map>Delete ...**
-7. Import the new ""**00.GM**"" in **Map>Import Map ...**
-8. On the **GM Menu**, open the "**Settings**"
-9. Open the Exported Compendium from step 6 and copy all its content with **select all** (Ctrl+A) and **copy** (Ctrl+C)
-10. Go to "**Import Compendium**" and **paste** (Ctrl+V) the content from last step
-11. Delete the existing ""**Lib:Compendium**"" and replace it with the one saved on step 5
+5. Remove the current "**00.GM**" on **Map>Delete ...**
+6. Import the new "**00.GM**" in **Map>Import Map ...**
+7. On the **GM Menu**, open the "**Settings**"
+8. Open the Exported Compendium from step 6 and copy all its content with **select all** (Ctrl+A) and **copy** (Ctrl+C)
+9. Go to "**Import Compendium**" and **paste** (Ctrl+V) the content from last step
 
-If these steps fail, try exporting the Campaign and GM macros, and the Campaign Properties. If that also keeps failing, do the oposite, **Export** your Compendium, Lib:Compendium and all other maps **except 00.DM**, open the newest Framework version and **import everything**.
+If these steps fail, try saving the Lib:Compendium on your campaign and replacing it on the "**00:GM**" exporting the Campaign and GM macros, and the Campaign Properties. If that also keeps failing, do the oposite, **Export** your Compendium, Lib:Compendium and all other maps **except 00.DM**, open the newest Framework version and **import everything**.
 
 ### Were I can get more Monsters, Spells and Character Options?
 
