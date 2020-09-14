@@ -52,6 +52,8 @@ That's not a question. To use your character sheet, you must be in the same map 
 
 If your character is on the current map and you still experience this problem, be sure the character token's name only contains letters and numbers, and refresh the character sheet and weapons.
 
+On versions 1.5 and newer, player tokens are referenced on a Library token, so this error should not appear on these versions.
+
 ### I making changes on my Character Sheet and sometimes rolls back to an older state.
 
 Not a question, if the changes don't take place immediately and you get an error message, be sure your token is present on the current map. Similarly, if the changes happened on another map, it's because the updated token is on that map, and the character sheet takes data from the current map.
