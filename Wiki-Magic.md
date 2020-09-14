@@ -58,7 +58,6 @@ Just basic explanation and a link.
 - What is a notebook? 
 - What can notebooks be used for?
 - Why would someone want to use a notebook? 
-- How can someone create a new notebook? 
 - How can someone edit an existing notebook? 
 - Should a GM or player modify an existing notebook that they did not create? 
 
