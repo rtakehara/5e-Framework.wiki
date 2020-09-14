@@ -70,7 +70,7 @@ Needs:
 
 ### [Pin Tokens](pin-tokens)
 
-Could use a couple images.
+Need to be updated
 
 ### [Manage Party](manage-party)
 
