@@ -62,7 +62,7 @@ Check the [Contributing](https://github.com/rtakehara/5e-Framework/blob/master/C
 
 ### Is it available in `insert language here`?
 
-No
+If it's not English, then no.
 
 ### Can I help translating it to `insert language here`?
 
