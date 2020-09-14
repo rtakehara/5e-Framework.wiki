@@ -12,6 +12,8 @@ On the **Pin Notes** window, you can click **Experience Points** to add a value 
 
 You can then open the **Party** window to distribute XP and Treasure by clicking **Ditribute XP** and **Distribute Treasure**, Items will show up on the bottom of the window and you can click **Move** to manually share them with each player.
 
+![Image of Pin Notes Window](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Pin%20Notes.png)
+
 ## Encounter
 
 From the **Encounter** window, you can select NPCs placed on the same map and click **Add**, select a pin to associate with that encounter and click **Save** to save that encounter.
@@ -23,3 +25,5 @@ With an encounter loaded, you can click **Select** to select all NPCs, **Show/Hi
 From the NPC list, you can click the names to open that NPC's Statblock, the HP to change it's value, and the Attack and Damage numbers to make an attack. These attacks are the first ones detected by the framework, some creatures have more than one type of attack. For those creatures you will have to open the Statblock, but for large groups of simple creatures those are enough.
 
 Finally, the **Total** line will show the total HP of all NPCs, and Challenge Rating and Experience Points. You can use these values as a guide to balance difficulty and copy the value to the **Experience Points** field on the **Pin** window.
+
+![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Encounter.png)
