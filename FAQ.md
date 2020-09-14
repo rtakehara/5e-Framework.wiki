@@ -58,6 +58,8 @@ On versions 1.5 and newer, player tokens are referenced on a Library token, so t
 
 Not a question, if the changes don't take place immediately and you get an error message, be sure your token is present on the current map. Similarly, if the changes happened on another map, it's because the updated token is on that map, and the character sheet takes data from the current map.
 
+On versions 1.5 and newer, player tokens are referenced on a Library token, so this error should not appear on these versions.
+
 ### How can I Contribute?
 
 Check the [Contributing](https://github.com/rtakehara/5e-Framework/blob/master/CONTRIBUTING.md). Thanks for the interest, by the way!
