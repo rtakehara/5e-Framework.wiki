@@ -32,7 +32,13 @@ Most versions will work fine with the following steps:
 8. Open the Exported Compendium from step 6 and copy all its content with **select all** (Ctrl+A) and **copy** (Ctrl+C)
 9. Go to "**Import Compendium**" and **paste** (Ctrl+V) the content from last step
 
-If these steps fail, try saving the Lib:Compendium on your campaign and replacing it on the "**00:GM**" exporting the Campaign and GM macros, and the Campaign Properties. If that also keeps failing, do the oposite, **Export** your Compendium, Lib:Compendium and all other maps **except 00.DM**, open the newest Framework version and **import everything**.
+If these steps fail, try the following:
+
+- saving the **Lib:Compendium** on your campaign and replacing it on the "**00:GM**" map
+- Export the Campaign and GM macros, and the Campaign Properties
+- If it still fails, do the oposite from, **Export** your Compendium, Lib:Compendium and all other maps **except 00.DM**, open the newest Framework version and **import everything**
+
+If nothing works and you think it is a bug, you can report it on [here](https://github.com/rtakehara/5e-Framework/issues/new/choose), explain the steps ou tried and provide the campaign files, be sure not to include sensitive data.
 
 ### Were I can get more Monsters, Spells and Character Options?
 
