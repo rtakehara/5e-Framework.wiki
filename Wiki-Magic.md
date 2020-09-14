@@ -42,10 +42,7 @@ Could use some images and [Creating New Content](Character-Creation#creating-new
 
 ### [Compendium](compendium)
 
-The page has just a basic explanation of what the compendium is.
-- How does it work? 
-- What can I find in the compendium? 
-- How can I add things to the compendium? 
+Could use some images
 
 ### [Bestiary](bestiary)
 
