@@ -1,19 +1,21 @@
 # Version 2.5
 
 [![](https://img.youtube.com/vi/ya4FeD0CzBg/mqdefault.jpg)](https://youtu.be/ya4FeD0CzBg)  
-[Automated Character Creation - Maptools D&D 5e Tutorial](https://youtu.be/ya4FeD0CzBg) (17:37)  
+[Automated Character Creation - Maptools D&D 5e Tutorial](https://youtu.be/ya4FeD0CzBg) (17:37)
+
 [![](https://img.youtube.com/vi/Vn4HzrNOJr8/mqdefault.jpg)](https://youtu.be/Vn4HzrNOJr8)  
-[Manual Character Creation - Maptools D&D 5e Tutorial](https://youtu.be/Vn4HzrNOJr8) (17:38)  
+[Manual Character Creation - Maptools D&D 5e Tutorial](https://youtu.be/Vn4HzrNOJr8) (17:38)
+
 [![](https://img.youtube.com/vi/o91V9_gLmn8/mqdefault.jpg)](https://youtu.be/o91V9_gLmn8)  
 [Custom Character Creation - Maptools D&D 5e Tutorial](https://youtu.be/o91V9_gLmn8) (15:25)
 
 # Version 2.4
 
-[![](https://img.youtube.com/vi/ve4jUajdD7g/mqdefault.jpg)](https://www.youtube.com/watch?v=ve4jUajdD7g)  
-[MapTool D&D 5e Framework 2.4.4 Tutorial](https://www.youtube.com/watch?v=ve4jUajdD7g) (2:06:33)
-
 [![](https://img.youtube.com/vi/U-iQyKN2G08/mqdefault.jpg)](https://youtu.be/U-iQyKN2G08)  
 [MapTool D&D 5e Framework 2.4 Tutorial](https://youtu.be/U-iQyKN2G08) (1:57:32)
+
+[![](https://img.youtube.com/vi/ve4jUajdD7g/mqdefault.jpg)](https://www.youtube.com/watch?v=ve4jUajdD7g)  
+[MapTool D&D 5e Framework 2.4.4 Tutorial](https://www.youtube.com/watch?v=ve4jUajdD7g) (2:06:33)
 
 # Version 2.0
 
