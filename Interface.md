@@ -66,7 +66,7 @@ You can customize MapTool interface any way you prefer, as a starting point, you
 
 ## General Shortcuts
 
-|Hotkey|Description|
+|Hotkey|User|Description|
 |:---:|:---:|---|
 |`Shift+F1`|GM|Share token image|
 |`F2`|GM|Hide/Show selected tokens|
