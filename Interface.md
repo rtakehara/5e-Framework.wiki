@@ -13,7 +13,7 @@ You can customize MapTool interface any way you prefer, as a starting point, you
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Note.png)|**Notebooks**||Opens the [Notebooks](notebooks) Menu|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/PC.png)|**Player Menu**|`F9` (Player)|Opens the [Player Menu](Interface#player-menu)|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/GM.png)|**GM Menu**|`F9` (GM)|Opens the [GM Menu](Interface#gm-menu)|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Party_Menu.png)|**Manage Party**||Opens the [Manage Party](manage-party) Window|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Party_Menu.png)|**Manage Party**|`F8` (GM)|Opens the [Manage Party](manage-party) Window|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Dice.png)|**Roll Dice**||Opens a custom [dice roll](dice-roller) input window|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Initiative.png)|**Initiative**||Opens the [Initiative Overlay](initiative)|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Select%20Map.png)|**Select Map**|`F10`|Opens the alternative Select Map menu|
