@@ -22,8 +22,6 @@ To use it, you just need MapTool installed and open the Framework with it, if yo
 
 See [Updating](Updating)
 
-If nothing works and you think it is a bug, you can report it on [here](https://github.com/rtakehara/5e-Framework/issues/new/choose), explain the steps ou tried and provide the campaign files, be sure not to include sensitive data.
-
 ### Were I can get more Monsters, Spells and Character Options?
 
 For legal reasons, only SRD content is available, you can create your own and share with your friends on your own, or find a way to import from D&D beyond or some other resource that you own.
