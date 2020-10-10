@@ -67,21 +67,17 @@ You can customize MapTool interface any way you prefer, as a starting point, you
 ## General Shortcuts
 
 |Hotkey|Description|
-|:---:|---|
-|`F7`|Opens the conditions menu|
-
-## GM Shortcuts
-
-|Hotkey|Description|
-|:---:|---|
-|`F2`|Hide/Show selected tokens|
-|`F3`|Expose Fog of War|
-|`F4`|Center Players on Current View|
-|`F5`|Next Turn|
-|`F6`|Request rolls from selected tokens|
-|`F8`|Open manage party window|
-
-## Player Shortcuts
-
-|Hotkey|Description|
-|:---:|---|
+|:---:|:---:|---|
+|`Shift+F1`|GM|Share token image|
+|`F2`|GM|Hide/Show selected tokens|
+|`F3`|GM|Expose Fog of War|
+|`F4`|GM|Center Players on Current View|
+|`F5`|GM|Next Turn|
+|`F6`|GM|Request rolls from selected tokens|
+|`F7`|Player and GM|Opens the conditions menu|
+|`F8`|GM|Open manage party window|
+|`F9`|Player and GM|Open the player or GM menu|
+|`F10`|Player and GM|Open the select map menu|
+|`F11`|Player and GM|Open the search bar|
+|`F12`|Player and GM|Open the Compendium|
+|`Ctrl+F12`|Player and GM|Close the Compendium|
