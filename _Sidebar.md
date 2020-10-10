@@ -22,6 +22,7 @@
 - **[Interface](interface)**
 - **[Video Tutorials](Video-Tutorials)**
 - **[FAQ](FAQ)**
+- **[Updating](Updating)**
 - [Markdown](Markdown)
 - [Troubleshooting](Troubleshooting)
 - [Changelog](Changelog)
