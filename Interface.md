@@ -75,9 +75,9 @@ You can customize MapTool interface any way you prefer, as a starting point, you
 |`F5`|GM|Next Turn|
 |`F6`|GM|Request rolls from selected tokens|
 |`F7`|Player and GM|Opens the conditions menu|
-|`F8`|GM|Open manage party window|
-|`F9`|Player and GM|Open the player or GM menu|
+|`F8`|GM|Open [Manage Party](manage-party) window|
+|`F9`|Player and GM|Open the [Player](Interface#player-menu) or [GM](Interface#gm-menu) menu|
 |`F10`|Player and GM|Open the select map menu|
-|`F11`|Player and GM|Open the search bar|
-|`F12`|Player and GM|Open the Compendium|
-|`Ctrl+F12`|Player and GM|Close the Compendium|
+|`F11`|Player and GM|Open the [Search](search) bar|
+|`F12`|Player and GM|Open the [Compendium](compendium)|
+|`Ctrl+F12`|Player and GM|Close the [Compendium](compendium)|
