@@ -5,7 +5,7 @@ The Bestiary is a monster reference list inside the 5e-Framework. It contains al
 ![Bestiary Window](https://imgur.com/w9BIoAF)
 [Bestiary Window](https://imgur.com/w9BIoAF)
 
-The 5e-Framework Compendium is fully-featured and includes all you needed to start running your own fantasy adventures. Use the Compendium to find bestiary entries and spawn monster tokens from the Bestiary into your maps. You can also import monster entries from DND Beyond into 5e-Framework to breathe new flavor into your campaign!
+The 5e-Framework Compendium is fully-featured and includes all you need to start running your own fantasy adventures. Use the Compendium to find bestiary entries and spawn monster tokens from the Bestiary into your maps. You can also import monster entries from DND Beyond into 5e-Framework to breathe new flavor into your campaign!
 
 (Starting with 5e-Framework v2.5.3, you can now import monsters from DND Beyond into your Bestiary.)
 
