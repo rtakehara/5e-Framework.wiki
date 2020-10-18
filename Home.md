@@ -48,3 +48,5 @@ The selected overlay display the macros on the selected token. Grouped and Ungro
 
 - [RP Tools Forum](https://forums.rptools.net/viewtopic.php?f=85&t=28435)
 - [MapTool Discord](https://discord.com/invite/hbn2bfn)
+- [Maptool Wiki](https://wiki.rptools.info/index.php/Main_Page)
+- [How to contribute](https://github.com/rtakehara/5e-Framework/blob/master/CONTRIBUTING.md)
