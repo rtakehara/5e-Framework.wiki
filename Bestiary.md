@@ -1,22 +1,26 @@
 ## What is the Bestiary?
 
-The Bestiary is a **Monster Manual** inside the 5e-Framework. It contains all creatures found in the 5th Edition SRD. The Bestiary saves you from making multiple trips to D&D Beyond! Essentially, the Bestiary is the equivalent to the Monsters section in the Roll20 D&D 5th Edition Compendium. Or it's equivalent to having a good Monster Manual by your side.
+The Bestiary is a monster reference list inside the 5e-Framework. It contains all the creatures found in the 5th Edition SRD for the world's most popular Role-playing game. The Bestiary will allow you to access a monsters statistics, also known as its statblock, providing you with the information needed to run that monster. It includes a cavalcade of classic fantasy creatures, including Zombies, Dragons, Golems, Mimics and more! Essentially, the Bestiary is the equivalent to the Monsters section in the Roll20 D&D 5th Edition Compendium. Or it's like having the complete [SRD](https://dnd.wizards.com/articles/features/systems-reference-document-srd) monster list at your fingertips.
 
-From within the Bestiary window - you can click on a **Creature Name** to open that creature's statblock, click **Make Token** to spawn that creature on the map, or click **Build Table** to update the bestiary. After importing a new monster to your bestiary, clicking **Build Table** will update and display that monster in the bestiary.
+The 5e-Framework Compendium is fully-featured and includes all you needed to start running your own fantasy adventures. Use the Compendium to find bestiary entries and spawn monster tokens from the Bestiary into your maps. You can also import monster entries from DND Beyond into 5e-Framework to breathe new flavor into your campaign!
 
-Starting with 5e-Framework v2.5.3, you can now import monsters from **DND Beyond** into your Bestiary.
+(Starting with 5e-Framework v2.5.3, you can now import monsters from DND Beyond into your Bestiary.)
 
-## How to use the Bestiary
+## How to use the Bestiary?
 
-Clicking on a creature's **Name** open up the creature's statblock.
+**Creature Name** - Opens that creatures statblock. Separate from a selected token's statblock macro.
 
-Clicking on **Make Token** will spawn your desired monster on the map.
+**Make Token** - Spawns the selected monster on the map.
+
+**Build Table** - Updates your Bestiary and displays new monster entries (after those new monster entries have been imported).
+
+More information coming soon
 
 ## How to Assign Token Art to Bestiary Entries
 
-Coming soon
+More information coming soon
 
-## How to Import Monsters from DND Beyond (using 5e Framework v2.5.3 and beyond)
+## How to Import Monsters from DND Beyond? (using 5e Framework v2.5.3 and beyond)
 
 To import monsters, you'll need to copy and paste the statblock found on DND Beyond. 5e Framework v2.5.3. can import monsters to the Bestiary using the Lib:DDB Importer token. For this tutorial, we'll import a Yeti since it's not in the Bestiary. The Yeti statblock will be provided below but can also be found [here](https://www.dndbeyond.com/monsters/yeti).
 
@@ -74,4 +78,4 @@ Chilling Gaze. The yeti targets one creature it can see within 30 feet of it. If
 
 **Step 8**: Click Build Table located on the top left of the bestiary window.
 
-After a short load, the monster should now be in the bestiary. Tables must be built in order for the new monster(s) to display in the Bestiary. Don't forget to  click the "Build Table" to update the bestiary table!
+After a short load, the new monster should now be in the bestiary. Table must be built in order for the new monster(s) to display in the Bestiary. Don't forget to click the "Build Table" to update the bestiary table!
