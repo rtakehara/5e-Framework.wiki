@@ -1,8 +1,8 @@
 ## What is the Bestiary?
 
-The Bestiary is a **Monster Manual** inside the 5e-Framework. It contains all creatures found in the 5th Edition SRD. The Bestiary saves you from making multiple trips to other D&D monster resources! Essentially, the Bestiary is the equivalent to the Monsters section in the Roll20 D&D 5th Edition Compendium. Or it's equivalent to having a good Monster Manual by your side.
+The Bestiary is a **Monster Manual** inside the 5e-Framework. It contains all creatures found in the 5th Edition SRD. The Bestiary saves you from making multiple trips to D&D Beyond! Essentially, the Bestiary is the equivalent to the Monsters section in the Roll20 D&D 5th Edition Compendium. Or it's equivalent to having a good Monster Manual by your side.
 
-Starting with 5e-Framework v2.5.3, you can now import monsters from DND Beyond into your Bestiary.
+Starting with 5e-Framework v2.5.3, you can now import monsters from **DND Beyond** into your Bestiary.
 
 From within the Bestiary window - you can click on a **Creature Name** to open that creature's statblock, click **Make Token** to spawn that creature on the map, or click **Build Table** to update the bestiary. After importing a new monster to your bestiary, clicking **Build Table** will update and display that monster in the bestiary.
 
