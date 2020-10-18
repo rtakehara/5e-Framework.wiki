@@ -45,8 +45,6 @@ Could use some images
 
 ### [Bestiary](bestiary)
 
-We need to create this page and include:
-- What is the bestiary and why is it important? 
 - What can someone use the bestiary for? 
 - How can a GM add NPC stats to an existing bestiary without using a JSON file? 
 - Does the JSON file need to have anything in particular to be able to be imported to add to the bestiary? 
