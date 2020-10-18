@@ -41,7 +41,8 @@ Could use some images and [Creating New Content](Character-Creation#creating-new
 
 ### [Compendium](compendium)
 
-Could use some images
+- Needs more information explaining what it is. The Compendium is essentially the _all_ 5th edition SRD information (spells, monsters, items, classes, etc) compiled into very elegant, convenient and accessible code. I think we need to "Sell" that to potential tabletop gamers little better.
+-Could use some images
 
 ### [Bestiary](bestiary)
 
