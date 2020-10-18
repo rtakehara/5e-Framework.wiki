@@ -1,4 +1,4 @@
-## What is the Bestiary
+## What is the Bestiary?
 
 The Bestiary is a **Monster Manual** inside the 5e-Framework. It contains all creatures found in the 5th Edition SRD. The Bestiary saves you from making multiple trips to other D&D monster resources! Essentially, the Bestiary is the equivalent to the Monsters section in the Roll20 D&D 5th Edition Compendium. Or it's equivalent to having a good Monster Manual by your side.
 
