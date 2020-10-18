@@ -6,7 +6,7 @@ From within the Bestiary window - you can click on a **Creature Name** to open t
 
 Starting with 5e-Framework v2.5.3, you can now import monsters from **DND Beyond** into your Bestiary.
 
-## How to Assign Token Art to your Bestiary Entries
+## How to Assign Token Art to Bestiary Entries
 
 Coming soon
 
