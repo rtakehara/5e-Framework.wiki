@@ -1,6 +1,6 @@
   - [How do I install 5e-Framework?](#how-do-i-install-5e-framework)
   - [How do I update the Framework?](#how-do-i-update-the-framework)
-  - [Were I can get more Monsters, Spells and Character Options?](#were-i-can-get-more-monsters-spells-and-character-options)
+  - [Where can I get more Monsters, Spells and Character Options?](#where-can-i-get-more-monsters-spells-and-character-options)
   - [I am getting a `"Error executing "switchToken": the token name or id "" is unknown.` message.](#i-am-getting-a-error-executing-switchtoken-the-token-name-or-id--is-unknown-message)
   - [I making changes on my Character Sheet and sometimes rolls back to an older state.](#i-making-changes-on-my-character-sheet-and-sometimes-rolls-back-to-an-older-state)
   - [How can I Contribute?](#how-can-i-contribute)
@@ -22,7 +22,7 @@ To use it, you just need MapTool installed and open the Framework with it, if yo
 
 See [Updating](Updating)
 
-### Were I can get more Monsters, Spells and Character Options?
+### Where can I get more Monsters, Spells and Character Options?
 
 For legal reasons, only SRD content is available, you can create your own and share with your friends on your own, or find a way to import from D&D beyond or some other resource that you own.
 
@@ -78,4 +78,4 @@ No
 
 ### Does it support Pathfinder 2?
 
-There are Pathfinder 2 frameworks made by others, 5e Framework doesn't, its a D&D framework.
+There are Pathfinder 2 frameworks made by others. 5e Framework doesn't support Pathfinder 2 - its a D&D framework.
