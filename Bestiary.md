@@ -6,6 +6,11 @@ From within the Bestiary window - you can click on a **Creature Name** to open t
 
 Starting with 5e-Framework v2.5.3, you can now import monsters from **DND Beyond** into your Bestiary.
 
+## How to use the Bestiary
+
+Clicking on a creature's **Name** open up the creature's statblock.
+Clicking on **Make Token** will spawn your desired monster on the map.
+
 ## How to Assign Token Art to Bestiary Entries
 
 Coming soon
