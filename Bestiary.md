@@ -6,6 +6,10 @@ From within the Bestiary window - you can click on a **Creature Name** to open t
 
 Starting with 5e-Framework v2.5.3, you can now import monsters from **DND Beyond** into your Bestiary.
 
+## How to Assign Token Art to your Bestiary Entries
+
+Coming soon
+
 ## How to Import Monsters from DND Beyond (using 5e Framework v2.5.3 and beyond)
 
 To import monsters, you'll need to copy and paste the statblock found on DND Beyond. 5e Framework v2.5.3. can import monsters to the Bestiary using the Lib:DDB Importer token. For this tutorial, we'll import a Yeti since it's not in the Bestiary. The Yeti statblock will be provided below but can also be found [here](https://www.dndbeyond.com/monsters/yeti).
