@@ -1,6 +1,6 @@
 ## What is the Bestiary?
 
-The Bestiary is a monster reference list inside the 5e-Framework. It contains all the creatures found in the 5th Edition SRD for the world's most popular Role-playing game. The Bestiary will allow you to access a monsters statistics, also known as its statblock, providing you with the information needed to run that monster. It includes a cavalcade of classic fantasy creatures, including Zombies, Dragons, Golems, Mimics and more! Essentially, the Bestiary is the equivalent to the Monsters section in the Roll20 D&D 5th Edition Compendium. Or it's like having the complete [SRD](https://dnd.wizards.com/articles/features/systems-reference-document-srd) monster list at your fingertips.
+The Bestiary is a monster reference list inside the 5e-Framework. It contains all the creatures found in the 5th Edition SRD for the world's most popular Role-playing game. The Bestiary will allow you to access a monsters statistics, also known as its **statblock**, providing you with the information needed to run that monster. It includes a cavalcade of classic fantasy creatures, including Zombies, Dragons, Golems, Mimics and more! Essentially, the Bestiary is the equivalent to the Monsters section in the Roll20 D&D 5th Edition Compendium. Or it's like having the complete [SRD](https://dnd.wizards.com/articles/features/systems-reference-document-srd) monster list at your fingertips.
 
 The 5e-Framework Compendium is fully-featured and includes all you needed to start running your own fantasy adventures. Use the Compendium to find bestiary entries and spawn monster tokens from the Bestiary into your maps. You can also import monster entries from DND Beyond into 5e-Framework to breathe new flavor into your campaign!
 
@@ -8,11 +8,13 @@ The 5e-Framework Compendium is fully-featured and includes all you needed to sta
 
 ## How to use the Bestiary?
 
-**Creature Name** - Opens that creatures statblock. Separate from a selected token's statblock macro.
+You'll notice three options when you open the Bestiary window.
 
-**Make Token** - Spawns the selected monster on the map.
+**Creature Name** - This opens the creatures **statblock** window - which itself includes additional options. This statblock window is different from a Selected token's statblock macro window.
 
-**Build Table** - Updates your Bestiary and displays new monster entries (after those new monster entries have been imported).
+**Make Token** - This spawns the selected monster on the map.
+
+**Build Table** - This updates your Bestiary and displays new monster entries in the Bestiary (after those new monster entries have been imported).
 
 More information coming soon
 
