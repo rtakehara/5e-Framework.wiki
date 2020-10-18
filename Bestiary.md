@@ -46,14 +46,14 @@ Claw. Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) 
 Chilling Gaze. The yeti targets one creature it can see within 30 feet of it. If the target can see the yeti, the target must succeed on a DC 13 Constitution saving throw against this magic or take 10 (3d6) cold damage and then be paralyzed for 1 minute, unless it is immune to cold damage. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If the target’s saving throw is successful, or if the effect ends on it, the target is immune to the Chilling Gaze of all yetis (but not abominable yetis) for 1 hour.
 ```
 
-**Step 4**: Click Save
+**Step 4**: Click Save.
 
-**Step 5**: Press OK to confirm the name
+**Step 5**: Press OK to confirm the name.
 
-**Step 6**: Close the "Import from D&D Beyond" window
+**Step 6**: Close the "Import from D&D Beyond" window.
 
-**Step 7**: Open up the Bestiary
+**Step 7**: Open up the Bestiary.
 
-**Step 8**: Click Build Table located on the top left of the bestiary window
+**Step 8**: Click Build Table located on the top left of the bestiary window.
 
 After a short load, the monster should now be in the bestiary. Tables must be built in order for the new monster(s) to display in the Bestiary. Don't forget to  click the "Build Table" to update the bestiary table!
