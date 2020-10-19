@@ -1,6 +1,6 @@
 ## What is the Bestiary?
 
-The Bestiary is a monster reference list inside the 5e-Framework. It contains all the creatures found in the 5th Edition SRD for the world's most popular Role-playing game. The Bestiary will allow you to access a monsters statistics, also known as its **statblock**, providing you with the information needed to run that monster. The monster list is made up of a cavalcade of classic fantasy creatures, including Dragons, Mimics, Golems and more! Essentially, the Bestiary is the equivalent to the Monsters section in the Roll20 D&D 5th Edition Compendium. Or it's like having the complete [SRD](https://dnd.wizards.com/articles/features/systems-reference-document-srd) monster list at your fingertips.
+The Bestiary is a monster reference list inside the 5e-Framework. It contains all the creatures found in the 5th Edition SRD for the world's most popular Role-playing game. The Bestiary will allow you to access a monsters statistics, also known as its **statblock**, providing you with the information needed to run that monster. The monster list is made up of a cavalcade of classic fantasy creatures, including Dragons, Mimics, Golems and more! Essentially, the Bestiary is equivalent to the Monsters section in the Roll20 D&D 5th Edition Compendium. It's like having the complete [SRD](https://dnd.wizards.com/articles/features/systems-reference-document-srd) monster list at your fingertips.
 
 [![image.png](https://i.postimg.cc/NfkPSkyX/image.png)](https://postimg.cc/LnhTZf34)
 
