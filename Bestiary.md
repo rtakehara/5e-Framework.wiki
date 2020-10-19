@@ -9,7 +9,7 @@ The 5e-Framework Compendium is fully-featured and includes all you need to start
 
 (Starting with 5e-Framework v2.5.3, you can now import monsters from DND Beyond into your Bestiary.)
 
-## How to use the Bestiary?
+## How do you use the Bestiary?
 
 When you click on **Bestiary** in the Compendium, a separate Bestiary window will appear. You'll notice three options in the Bestiary window.
 
