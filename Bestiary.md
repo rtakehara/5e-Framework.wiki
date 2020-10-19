@@ -23,7 +23,23 @@ More information coming soon
 
 ## How to Assign Token Art to Bestiary Entries
 
-More information coming soon
+Let's go over how to assign tokens to bestiary entries. In this example, I'm going assign a vampire token to the Vampire in the bestiary. If you'd like to follow along need a token
+
+Step 1. Open your Bestiary and click **Make Token**. A semi-transparent token will spawn on your map.
+
+![](https://imgur.com/5WsIi2v)
+
+Step 2. Double-clcck on the token and press the green + where the token art is.
+
+Step 3. Assign a token and press OK.
+
+Step 4. Select Statblock at the top of the screen. Notice that the old token art next to Statblock hasn't changed. That's ok.
+
+Step 5. Click Settings.
+
+Step 6. Click Token, select the new token and press Ok
+
+Now all 
 
 ## How to Import Monsters from DND Beyond? (using 5e Framework v2.5.3 and beyond)
 
