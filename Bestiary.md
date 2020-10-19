@@ -23,13 +23,13 @@ More information coming soon
 
 ## How to Assign Token Art to Bestiary Entries
 
-Let's go over how to assign tokens to bestiary entries. In this example, I'm going assign a vampire token to the Vampire in the bestiary. If you'd like to follow along need a token
+By default, all tokens in the Bestiary have generic tokens. Let's go over how to assign specific tokens to specific entries. In this example, I'm going assign a vampire token to the Vampire in the bestiary. If you'd like to follow along need a token
 
 Step 1. Open your Bestiary and click **Make Token**. A semi-transparent token will spawn on your map.
 
-![](https://imgur.com/5WsIi2v)
+https://imgur.com/5WsIi2v
 
-Step 2. Double-clcck on the token and press the green + where the token art is.
+Step 2. Double-click on the token and press the green + where the token art is.
 
 Step 3. Assign a token and press OK.
 
