@@ -2,10 +2,13 @@
 
 The Bestiary is a monster reference list inside the 5e-Framework. It contains all the creatures found in the 5th Edition SRD for the world's most popular Role-playing game. The Bestiary will allow you to access a monsters statistics, also known as its **statblock**, providing you with the information needed to run that monster. The monster list is made up of a cavalcade of classic fantasy creatures, including Dragons, Mimics, Golems and more! Essentially, the Bestiary is the equivalent to the Monsters section in the Roll20 D&D 5th Edition Compendium. Or it's like having the complete [SRD](https://dnd.wizards.com/articles/features/systems-reference-document-srd) monster list at your fingertips.
 
+[![image.png](https://i.postimg.cc/NfkPSkyX/image.png)](https://postimg.cc/LnhTZf34)
 
 The 5e-Framework Compendium is fully-featured and includes all you need to start running your own fantasy adventures. Use the Compendium to find bestiary entries and spawn monster tokens from the Bestiary into your maps. You can also import monster entries from DND Beyond into 5e-Framework to breathe new flavor into your campaign!
 
 (Starting with 5e-Framework v2.5.3, you can now import monsters from DND Beyond into your Bestiary.)
+
+***
 
 ## How do you use the Bestiary?
 
@@ -19,9 +22,11 @@ When you click on **Bestiary** in the Compendium, a separate Bestiary window wil
 
 More information coming soon
 
-## How to Assign Token Art to Bestiary Entries
+***
 
-By default, all tokens in the Bestiary have generic tokens. Let's go over how to assign specific tokens to specific entries. In this example, I'm going assign a Vampire token to the Vampire entry in the bestiary. If you'd like to follow along need a token
+## How do you Assign Tokens to Bestiary Entries
+
+By default, all tokens in the Bestiary have generic tokens. Let's go over how to assign a specific token to a specific entry. In this example, I'm going assign a token to the Vampire entry in the bestiary.
 
 **Step 1**. Open your Bestiary and click **Make Token**. A semi-transparent token will spawn on your map.
 
@@ -45,7 +50,9 @@ By default, all tokens in the Bestiary have generic tokens. Let's go over how to
 
 [![image.png](https://i.postimg.cc/6qfVTznx/image.png)](https://postimg.cc/YLjLs6dd)
 
-Now , all Vampire tokens you spawn will have this token assigned to it.
+That's all there is to it! Now, any Vampire you spawn from the Bestiary will display the token you selected.
+
+***
 
 ## How to Import Monsters from DND Beyond? (using 5e Framework v2.5.3 and beyond)
 
