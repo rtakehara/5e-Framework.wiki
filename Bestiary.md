@@ -3,7 +3,6 @@
 The Bestiary is a monster reference list inside the 5e-Framework. It contains all the creatures found in the 5th Edition SRD for the world's most popular Role-playing game. The Bestiary will allow you to access a monsters statistics, also known as its **statblock**, providing you with the information needed to run that monster. The monster list is made up of a cavalcade of classic fantasy creatures, including Dragons, Mimics, Golems and more! Essentially, the Bestiary is the equivalent to the Monsters section in the Roll20 D&D 5th Edition Compendium. Or it's like having the complete [SRD](https://dnd.wizards.com/articles/features/systems-reference-document-srd) monster list at your fingertips.
 
 ![Bestiary Window](https://imgur.com/w9BIoAF)
-[Bestiary Window](https://imgur.com/w9BIoAF)
 
 The 5e-Framework Compendium is fully-featured and includes all you need to start running your own fantasy adventures. Use the Compendium to find bestiary entries and spawn monster tokens from the Bestiary into your maps. You can also import monster entries from DND Beyond into 5e-Framework to breathe new flavor into your campaign!
 
@@ -27,7 +26,7 @@ By default, all tokens in the Bestiary have generic tokens. Let's go over how to
 
 Step 1. Open your Bestiary and click **Make Token**. A semi-transparent token will spawn on your map.
 
-https://imgur.com/5WsIi2v
+![](https://imgur.com/5WsIi2v)
 
 Step 2. Double-click on the token and press the green + where the token art is.
 
