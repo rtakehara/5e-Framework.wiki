@@ -34,7 +34,7 @@ By default, all tokens in the Bestiary have generic tokens. Let's go over how to
 
 [![image.png](https://i.postimg.cc/1zLwRbgj/image.png)](https://postimg.cc/wtQ70fQX)
 
-**Step 3**. Choose your desired token and press **OK**.
+**Step 3**. Choose your desired token, press **OK** then press **OK** to exit the Edit Token window.
 
 **Step 4**. Select **Statblock** at the top of the screen. Notice that the old token art next to Statblock hasn't changed. That's ok.
 
