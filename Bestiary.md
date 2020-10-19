@@ -9,7 +9,6 @@ The 5e-Framework Compendium is fully-featured and includes all you need to start
 (Starting with 5e-Framework v2.5.3, you can now import monsters from DND Beyond into your Bestiary.)
 
 ***
-
 ## How do you use the Bestiary?
 
 When you click on **Bestiary** in the Compendium, a separate Bestiary window will appear. You'll notice three options in the Bestiary window.
@@ -23,7 +22,6 @@ When you click on **Bestiary** in the Compendium, a separate Bestiary window wil
 More information coming soon
 
 ***
-
 ## How do you Assign Tokens to Bestiary Entries
 
 By default, all tokens in the Bestiary have generic tokens. Let's go over how to assign a specific token to a specific entry. In this example, I'm going assign a token to the Vampire entry in the bestiary.
@@ -53,7 +51,6 @@ By default, all tokens in the Bestiary have generic tokens. Let's go over how to
 That's all there is to it! Now, any Vampire you spawn from the Bestiary will display the token you selected.
 
 ***
-
 ## How to Import Monsters from DND Beyond? (using 5e Framework v2.5.3 and beyond)
 
 To import monsters, you'll need to copy and paste the statblock found on DND Beyond. 5e Framework v2.5.3. can import monsters to the Bestiary using the Lib:DDB Importer token. For this tutorial, we'll import a Yeti since it's not in the Bestiary. The Yeti statblock will be provided below but can also be found [here](https://www.dndbeyond.com/monsters/yeti).
