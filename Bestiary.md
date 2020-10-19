@@ -51,7 +51,7 @@ By default, all tokens in the Bestiary have generic tokens. Let's go over how to
 That's all there is to it! Now, any Vampire you spawn from the Bestiary will display the token you selected.
 
 ***
-## How to Import Monsters from DND Beyond? (using 5e Framework v2.5.3 and beyond)
+## How do you Import Monsters from DND Beyond? (using 5e Framework v2.5.3 and beyond)
 
 To import monsters, you'll need to copy and paste the statblock found on DND Beyond. 5e Framework v2.5.3. can import monsters to the Bestiary using the Lib:DDB Importer token. For this tutorial, we'll import a Yeti since it's not in the Bestiary. The Yeti statblock will be provided below but can also be found [here](https://www.dndbeyond.com/monsters/yeti).
 
