@@ -101,7 +101,7 @@ Chilling Gaze. The yeti targets one creature it can see within 30 feet of it. If
 
 **Step 4**. Click **Save**.
 
-**Step 5**. Press **OK **to confirm the name.
+**Step 5**. Press **OK** to confirm the name.
 
 **Step 6**. Close the "Import from D&D Beyond" window.
 
