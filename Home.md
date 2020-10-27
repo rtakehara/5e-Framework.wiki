@@ -28,9 +28,11 @@ To open a statblock window for an already-created NPC or PC (creation covered el
 
 Keep the Chat and optionally other frames like the Compendium, GM, Selected and Library frames tabbed on one side of the screen.
 
+The Chat is where all dice rolls will be output, as well as other messages and possibly chat, and the Compendium displays and organizes almost everything in the framework, characters, equipment, classes, features, tables, notebooks...
+
 ## 4. Initiative Tracker Overlay
 
-The Initiative tracker replaces the default Initiative frame, simplifying and adding functionality.
+The Initiative tracker replaces the default Initiative frame, simplifying and adding functionality specific to the framework.
 
 ## 5. Statsheet
 
@@ -38,11 +40,13 @@ The statsheet and portrait will display HP, AC, Passive checks and Elevation whe
 
 ## 6. Mini Menu Overlay
 
-The Mini Menu can be toggled on and off, it displays links to useful menus, functions and features of the framework.
+The Mini Menu can be toggled on and off, it displays links to useful menus, functions and features of the framework, and shortcuts to character sheets, various dice rolls, notebooks and help.
 
 ## 7. Selected Overlay
 
-The selected overlay display the macros on the selected token. Grouped and Ungrouped macros can be hidden.
+The selected overlay display the image of the selected token, all it's macros on the right, and other utility tools on the right. If you select two tokens, it will display the distance between them.
+
+The utility tools include interacting with an object, setting elevation, visibility and light and many others.
 
 # Community
 
