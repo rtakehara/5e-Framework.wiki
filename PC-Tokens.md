@@ -2,6 +2,8 @@ For a Player to use a PC Token, they need to have ownership of that token and it
 
 # Character Sheets
 
+[![screenshot](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Character_Sheet.png)](https://raw.githubusercontent.com/rtakehara/5e-Framework/master/Resources/Wiki/Character_Sheet.png)
+
 To start using your Character Sheets, first you need to set up a character. To do so, a token must be owned and be set up as PC. With it selected, open the [Player Menu](Getting-Started#player-menu) and select **New PC**. You can now start creating your character.
 
 ## Creating a Character
