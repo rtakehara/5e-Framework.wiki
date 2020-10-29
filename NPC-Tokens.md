@@ -3,6 +3,8 @@ NPC Tokens store and display NPC statblocks.
 # Creating NPC Tokens
 There are a couple of methods for creating an NPC token. 
 
+[![screenshot](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/NPC_Statblock.png)](https://raw.githubusercontent.com/rtakehara/5e-Framework/master/Resources/Wiki/NPC_Statblock.png)
+
 ## Option 1: Compendium > Bestiary Method
 To create an NPC token using the Compendium Bestiary: 
 1. Open the Compendium by selecting the top icon in the Mini Map Overlay (the 4 books), by clicking "Compendium" in the Campaign window, or by using the keyboard shortcut F12. 
