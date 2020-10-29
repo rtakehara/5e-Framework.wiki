@@ -13,6 +13,7 @@
 - [Search Tool](Search-Tool)
 - [Dice Roller](Dice-Roller)
 - [Pin Tokens](Pin-Tokens)
+- [Fantasy Languages](Fantasy-Languages)
 - [Manage Party](Manage-Party)
 - [Other Macros](Other-Macros)
 - [Settings](Settings)
