@@ -14,6 +14,8 @@ If the framework doesn't include certain races and backgrounds, you can select *
 
 ## Using the Compendium
 
+[![screenshot](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Compendium_Class_Table.png)](https://raw.githubusercontent.com/rtakehara/5e-Framework/master/Resources/Wiki/Compendium_Class_Table.png)
+
 To use the [compendium](compendium) to create a character, make a new PC token by clicking on **New Character** on the [Compendium](compendium) and leaving the "Launch setup wizard" unchecked on the input window or dragging and dropping a token from your computer and clicking **New PC**.
 
 Then, from the [compendium](compendium), open the chosen Race, Background and Class and click the **Move** link and select your token to add each feature.
@@ -25,5 +27,7 @@ You can open the Weapons, Armor, Tools and Adventuring Gear and click **Move** t
 Finally, you can open the Feats List window and Other Options to add any remaining features.
 
 ## Creating New Content
+
+[![screenshot](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Class_Editor.png)](https://raw.githubusercontent.com/rtakehara/5e-Framework/master/Resources/Wiki/Class_Editor.png)
 
 The GM can create new races, backgrounds, feats, classes and subclasses on the **Settings** Window.
