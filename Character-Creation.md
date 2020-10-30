@@ -2,6 +2,8 @@ There are 3 methods for creating new Player Characters, using the **Character Cr
 
 ## Character Creation Wizard
 
+[![screenshot](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Wizard_Window.png)](https://raw.githubusercontent.com/rtakehara/5e-Framework/master/Resources/Wiki/Wizard_Window.png)
+
 To use the wizard, make a new PC token by clicking on **New Character** on the [Compendium](compendium) and checking the "Launch setup wizard" on the input window or dragging and dropping a token from your computer and clicking **New PC** and then **1st Level** on the [player menu](interface#player-menu).
 
 This will open the Wizard window, from there, read the instructions, select any choice offered and click **Next** to go to the next step, or **Skip** to ignore that step and make changes later.
