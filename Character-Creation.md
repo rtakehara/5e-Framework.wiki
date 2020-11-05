@@ -26,7 +26,7 @@ You can open the Weapons, Armor, Tools and Adventuring Gear and click **Move** t
 
 Finally, you can open the Feats List window and Other Options to add any remaining features.
 
-## Creating New Content
+# Creating New Content
 
 [![screenshot](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Class_Editor.png)](https://raw.githubusercontent.com/rtakehara/5e-Framework/master/Resources/Wiki/Class_Editor.png)
 
