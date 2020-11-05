@@ -5,6 +5,8 @@ You can also use the search bar on the [Compendium](compendium) to get the same 
 So far, you can search for:
 
 - Player Characters
+- Notebooks
+- Notebook Chapters
 - Classes
 - Subclasses
 - Class Spell Lists
@@ -13,8 +15,6 @@ So far, you can search for:
 - Spells
 - Optional Features
 - Monsters and NPCs
-- Notebooks
-- Notebook Chapters
 - Maps
 - Image Tokens
 
