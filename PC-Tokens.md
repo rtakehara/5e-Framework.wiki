@@ -1,4 +1,4 @@
-For a Player to use a PC Token, they need to have ownership of that token and it must be set as PC.
+For a Player to use a PC Token, they need to have ownership of that token and it must be set as PC. PC tokens have a **Character Sheet**, a **Description Sheet** and a **Spellcasting Sheet** with all their info, and a **Statblock** with a simplified overview similar to an **NPC Statblock**.
 
 # Character Sheets
 
