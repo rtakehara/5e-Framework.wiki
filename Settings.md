@@ -144,6 +144,6 @@ Changes various player permissions across the framework.
 **Access to Bestiary:** Allows players to open and see creatures loaded on the bestiary.
 **Identify Equipment:** Allows players to set equipment as identified or unidentified.
 
-# PC Token Info
+### Table Blacklist
 
-Shows all PC tokens placed across all maps. Clicking on the token Name will Open the map and select the token.
+Coming soon
