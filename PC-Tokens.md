@@ -19,3 +19,5 @@ To edit a field on the character sheet, click on the field's name and start edit
 To use the Character Creation Wizard, open the [Player Menu](Getting-Started#player-menu) and select **1st Level** (or **Level Up** if you already did this step for first level).
 
 Follow the steps on the Wizard window, choosing the options prompted. By default, the Wizard only offers SRD content as options, but you can manually include custom content.
+
+## Using a Player Character
