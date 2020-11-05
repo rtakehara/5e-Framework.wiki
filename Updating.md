@@ -14,6 +14,7 @@ Most versions will work fine with the following steps:
 
 If these steps fail, try the following:
 
+- Go to **Window>Tables** on both the up-to-date Framework and your campaign file, export all the Tables from the Framework and import on your campaign, replacing duplicated ones.
 - saving the **Lib:Compendium** on your campaign and replacing it on the "**00:GM**" map
 - Export the Campaign and GM macros, and the Campaign Properties
 - If it still fails, do the oposite from, **Export** your Compendium, Lib:Compendium and all other maps **except 00.DM**, open the newest Framework version and **import everything**
