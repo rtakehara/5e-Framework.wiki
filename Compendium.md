@@ -10,6 +10,10 @@ The search bar can search any content loaded in the framework, Classes, Characte
 
 Displays all player characters and allows new PCs to be created, clicking on it's name will open the character's **Statblock** and you can create a new token for that character from there.
 
+## Notebooks
+
+Displays all notebooks found on the campaign, as well as notebook pages, clicking on each page will open it, or click the notebook name to open it's index. If the notebook has a color label it will also display it's color. More notebooks can be added from the "+" link.
+
 ## Races
 
 This section displays all races loaded by default, more can be added from the Framework **Settings**. Clicking on a race opens a window with that race's features, and can be added to a player from there.
@@ -41,10 +45,6 @@ Displays specific optional class features such as fighting styles, invocations a
 ## Bestiary
 
 Opens a window with all loaded and indexed NPCs, and more can be created or loaded into the map using the New NPC button. From the **Creature List** window, creatures can be sorted by name, type, CR or book source. If new creatures are added to the compendium, you need to click "**Build Table**" to index the new creatures so they can be displayed.
-
-## Notebooks
-
-Displays all notebooks found on the campaign, as well as notebook pages, clicking on each page will open it, or click the notebook name to open it's index. If the notebook has a color label it will also display it's color. More notebooks can be added from the "+" link.
 
 ## Maps
 
