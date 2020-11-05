@@ -1,3 +1,16 @@
+#### 2.5.3
+
+* Statblocks now displays an Info window for both NPCs and PCs
+* Elevation now displays a bar when not at ground level
+* Distance between selected tokens now takes elevation into account
+* New output "Ask" will ask the output every dice roll
+* New quick toggle between All/Self for GM dice rolls
+* New setting to display statblocks on the same frame, separate PCs from NPCs or use individual frames
+* Creature List now can  sort by CR properly
+* Small bug fixes
+* Added input for custom skill, ability, save and attack rolls
+* Included a D&D Beyond Monster and Spell importer
+
 #### 2.5.2
 
 * New tool to request specific dice rolls
