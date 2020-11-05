@@ -30,3 +30,5 @@ To assign a token as an NPC:
 To see if it worked, select the NPC token you just created and check if a dark red Statblock button appears in the selection pane. 
 
 Clicking on the Statblock button will show the stats for the creature you just created. If you selected "Add New," the Statblock will be empty and you will need to fill that out manually to create a new beast/monster for the Bestiary.
+
+# Using an NPC Statblock
