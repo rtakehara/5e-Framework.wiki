@@ -21,3 +21,5 @@ To use the Character Creation Wizard, open the [Player Menu](Getting-Started#pla
 Follow the steps on the Wizard window, choosing the options prompted. By default, the Wizard only offers SRD content as options, but you can manually include custom content.
 
 # Using a Character Sheet
+
+# Other PC token tools and macros
