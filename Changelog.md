@@ -1,3 +1,26 @@
+#### 2.5.4
+
+* Dice rolls made from equipment, features or spells will display an link to the description dialog
+* Various improvements to the Cast option on the Spell description, such as:
+    * asking if you want to roll spell atack, share spell DC, what atribute to roll for DC
+    * auto detect if it needs a roll, DC and template
+    * automatically apply concentration and ask if you want to break concentration on a spell
+* Included a link on equiped weapon descriptions to attack (will consume ammunition if one is configured)
+* Included a link on features and additional features to consume resources, if the names match (for example, "Metamagic: Carefull Spell"  and "Metamagic: Distant Spell" will both consume the "Metamagic" resource)
+* Added a Rest macro to reset various resources based on short and long rest mechanics
+* Added support to fantasy languages
+* Included damage resistances, immunities, vulnerabilities and condition immunities to the character description sheet and statblock
+* Included option to share notebook pages on map
+* Notebook indexes now share a frame with the compendium
+* Included a Rules notebook with content from the SRD
+* Included Equipment Packs as items
+* Included Equipment Packs category on compendium and tables
+* New weather effects included
+* Included table blacklist in Settings to separate framework tables from game tables
+* Tiny performance improvements to the markdown syntax
+* Various small design changes
+* Various bugfixes
+
 #### 2.5.3
 
 * Statblocks now displays an Info window for both NPCs and PCs
