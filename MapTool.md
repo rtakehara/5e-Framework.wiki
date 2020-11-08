@@ -2,12 +2,21 @@
 
 # Setting a server up
 
+[![](https://i.ytimg.com/an_webp/hV2Y0X__Gcc/mqdefault_6s.webp?du=3000&sqp=CNbcnv0F&rs=AOn4CLCGKaTg08PAIch7TbIuAit97Zq9lw)](https://www.youtube.com/watch?v=hV2Y0X__Gcc)  
+[MapTool Tutorial - 13.1. Playing with Maptool - Over the Internet](https://www.youtube.com/watch?v=hV2Y0X__Gcc) (07:41)
+
+[![](https://i.ytimg.com/an_webp/KpCQC_sU8k4/mqdefault_6s.webp?du=3000&sqp=CPzNnv0F&rs=AOn4CLCaejCwgF0oftfgQoHtSMrw3bjkbg)](https://www.youtube.com/watch?v=KpCQC_sU8k4)  
+[13.1.1. Port Forwarding Issues](https://www.youtube.com/watch?v=KpCQC_sU8k4) (02:59)
+
 # Using Vision Blocking Layer
 
 [![](https://i.ytimg.com/an_webp/DkIGDchwFx0/mqdefault_6s.webp?du=3000&sqp=CNzKnv0F&rs=AOn4CLCzFdlTfuAOg_18ceFIik4blehRIw)](https://www.youtube.com/watch?v=DkIGDchwFx0)  
 [MapTool Vision Blocking Layer](https://www.youtube.com/watch?v=DkIGDchwFx0) (11:54)
 
 ## Visibility Settings
+
+[![](https://i.ytimg.com/an_webp/XBX0KluxFWI/mqdefault_6s.webp?du=3000&sqp=CMrcnv0F&rs=AOn4CLCyBLhRgnFRTXAGEHcR3dUi-kyfmg)](https://www.youtube.com/watch?v=XBX0KluxFWI&t)  
+[MapTool Tutorial - 16. Vision, Lighting, and Fog of War](https://www.youtube.com/watch?v=XBX0KluxFWI&t) (12:37)
 
 ## Creating Doors and Secret Doors
 
