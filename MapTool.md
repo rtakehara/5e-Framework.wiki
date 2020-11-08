@@ -11,6 +11,9 @@
 
 ## Creating Doors and Secret Doors
 
+[![](https://i.ytimg.com/an_webp/XNaWERrQbgk/mqdefault_6s.webp?du=3000&sqp=CIDSnv0F&rs=AOn4CLA-MKif7rPgueSf2upYb6PDkmPnNA)](https://www.youtube.com/watch?v=XNaWERrQbgk)  
+[MapTool - Fast and Easy VBL Doors](https://www.youtube.com/watch?v=XNaWERrQbgk) (04:00)
+
 # Aligning Grid
 
 [![](https://i.ytimg.com/an_webp/nbKCzseBgTI/mqdefault_6s.webp?du=3000&sqp=CLDCnv0F&rs=AOn4CLAXYn0omkDEsH64IJgBtEPaBerkVw)](https://youtu.be/nbKCzseBgTI?t=67)  
