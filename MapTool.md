@@ -19,7 +19,7 @@
 # Drawing
 
 [![](https://i.ytimg.com/an_webp/BTwaRMWRHto/mqdefault_6s.webp?du=3000&sqp=CPymnv0F&rs=AOn4CLAaG-W-YMC65EgBsmRNkq_wAJPZPg)](https://www.youtube.com/watch?v=BTwaRMWRHto&t)  
-[MapTool Tutorial - 15. Keyboard Shortcuts](https://www.youtube.com/watch?v=BTwaRMWRHto&t) (08:12)
+[MapTool Tutorial: Drawing Tools](https://www.youtube.com/watch?v=BTwaRMWRHto&t) (08:12)
 
 # Using Shortcuts
 
