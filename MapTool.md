@@ -39,4 +39,5 @@
 # Using Shortcuts
 
 [![](https://i.ytimg.com/an_webp/S4-sSQllAcQ/mqdefault_6s.webp?du=3000&sqp=CMylnv0F&rs=AOn4CLAM1YxkgPh5Rqn6M7tnH6qpKS_9aQ)](https://www.youtube.com/watch?v=S4-sSQllAcQ)  
-[MapTool Tutorial - 15. Keyboard Shortcuts](https://www.youtube.com/watch?v=S4-sSQllAcQ) (10:49)
+[MapTool Tutorial - 15. Keyboard Shortcuts](https://www.youtube.com/watch?v=S4-sSQllAcQ) (10:49) <br>
+[Maptool Shortcut Keys](https://wiki.rptools.info/index.php/Shortcut_Keys)
