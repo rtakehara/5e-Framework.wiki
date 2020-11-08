@@ -1,6 +1,6 @@
 # Interface
 
-[MapTool Tutorial - 01. Introduction](https://www.youtube.com/watch?v=9rVo2Yj-xcw&list=PLD4i-ngGs9thEXoHaxzRqD0b3zWcmpAOn&index=1) (17:03)
+[MapTool Tutorial - 01. Introduction](https://www.youtube.com/watch?v=9rVo2Yj-xcw&list=PLD4i-ngGs9thEXoHaxzRqD0b3zWcmpAOn&index=1) (17:03) <br>
 [MapTool Tutorial - 02. Initial Setup - Revised](https://www.youtube.com/watch?v=u6Uv33cRxGk&list=PLD4i-ngGs9thEXoHaxzRqD0b3zWcmpAOn&index=2) (12:24)
 
 # Setting a server up
@@ -29,7 +29,7 @@
 # Aligning Grid
 
 [![](https://i.ytimg.com/an_webp/nbKCzseBgTI/mqdefault_6s.webp?du=3000&sqp=CLDCnv0F&rs=AOn4CLAXYn0omkDEsH64IJgBtEPaBerkVw)](https://youtu.be/nbKCzseBgTI?t=67)  
-[Maptool The Simple Way (Updated)](https://youtu.be/nbKCzseBgTI?t=67) (10:51)
+[Maptool The Simple Way (Updated)](https://youtu.be/nbKCzseBgTI?t=67) (Specifically 1:07 - 3:03)
 
 # Drawing
 
