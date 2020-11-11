@@ -66,7 +66,7 @@ Yes.
 
 ### What are the advantages over Roll20?
 
-MapTool is free, open source and extremely flexible. It's not browser-based so you have to download and install it, but because of that, it doesn't depend on a remote server. That means you're not dependent on the Roll20 servers, you can use really high resolution images and you're not restricted in storage size. MapTool supports advanced features like Dynamic Lighting, Vision, Fog of War and much more. MapTool also features its own scripting language - allowing you to code and share your own creations. 
+MapTool is free, open source and extremely flexible. It's not browser-based so you have to download and install it, but because of that, it doesn't depend on a remote server. That means you're not dependent on Roll20 servers, you can use high resolution images and you're not restricted in storage size. MapTool supports advanced features like Dynamic Lighting, Vision, Fog of War and much more. MapTool also features its own scripting language - allowing you to code and share your own creations. 
 
 MapTool already has a large library of ready-to-use "drop-in" resources to enhance your game! Some of these resources include animated doors, localized audio, teleport pads, random treasure generators and weather effects. Features like these require a subscription from the other guys! If you don't find a framework for your RPG of choice, you can make your own and share with others!
 
