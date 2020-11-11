@@ -58,11 +58,11 @@ I know it's not the same thing, but you can translate the Monsters, Features and
 
 ### Does it work on Mobile?
 
-No
+No.
 
 ### Does it Support Fog of War/Dynamic Lighting?
 
-Yes
+Yes.
 
 ### What are the advantages over Roll20?
 
@@ -74,8 +74,8 @@ Some of these advantages are subjective to your expectations, use the tool best 
 
 ### Does it have D&D Beyond integration?
 
-No
+It has partial intergration. Currently, you can import Monsters and Spells from D&D Beyond.
 
 ### Does it support Pathfinder 2?
 
-There are Pathfinder 2 frameworks made by others. 5e Framework doesn't support Pathfinder 2 - its a D&D framework.
+There are Pathfinder 2 frameworks made by others. 5e-Framework doesn't support Pathfinder 2 - it's a D&D framework.
