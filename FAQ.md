@@ -14,7 +14,7 @@
 
 ### How do I install 5e-Framework?
 
-You don't install it, a framework is just a campaign file for MapTool (with lots of code that makes the interface between an RPG and MapTool easier - like character sheets and dice rolls.) You just open it and add on to it.
+You don't install it. A framework is just a campaign file for MapTool (with lots of code that makes interfacing between an RPG and MapTool easier - like character sheets and dice rolls.) You just open it and add on to it.
 
 To use it, you just need MapTool installed and open the Framework with it. If you already have content, you can drag and drop images for maps and handouts, and copy and paste text and edit it.
 
