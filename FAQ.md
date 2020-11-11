@@ -66,7 +66,7 @@ Yes.
 
 ### What are the advantages over Roll20?
 
-MapTool is free, open source and extremely flexible, It's not browser based so you have to download and install it, but because of that, it doesn't depend on a remote server and you can have really high resolution images. If you don't find a framework for your RPG of choice, you can make your own and share with others.
+MapTool is free, open source and extremely flexible. It's not browser based so you have to download and install it, but because of that, it doesn't depend on a remote server and you can have really high resolution images. If you don't find a framework for your RPG of choice, you can make your own and share with others.
 
 The 5e Framework is a D&D 5th edition framework, it's easy to edit content and it automates a lot of rolls other gameplay mechanics.
 
