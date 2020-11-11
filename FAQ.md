@@ -14,9 +14,9 @@
 
 ### How do I install 5e-Framework?
 
-You don't install it, a framework is just a campaign file for MapTool with a lot of code that makes the interface between an RPG and MapTool easier, like character sheets, dice rolls. you just open it and create your own stuff.
+You don't install it, a framework is just a campaign file for MapTool (with lots of code that makes the interface between an RPG and MapTool easier - like character sheets and dice rolls.) You just open it and add on to it.
 
-To use it, you just need MapTool installed and open the Framework with it, if you already have content, you can drag and drop images for maps and handouts, and copy and paste text and edit it.
+To use it, you just need MapTool installed and open the Framework with it. If you already have content, you can drag and drop images for maps and handouts, and copy and paste text and edit it.
 
 ### How do I update the Framework?
 
@@ -24,7 +24,7 @@ See [Updating](Updating)
 
 ### Where can I get more Monsters, Spells and Character Options?
 
-For legal reasons, only SRD content is available, you can create your own and share with your friends on your own, or find a way to import from D&D beyond or some other resource that you own.
+For legal reasons, only SRD content is available in the 5e-Framework. You can create your own and share among friends or import from D&D Beyond (or another resource you own.) 5e-Framework version 2.5.3 includes the ddb importer, allowing you to easily import monsters and spells from D&D Beyond.
 
 To import new content that you got somehow, open the JSON file and copy it's content, then in the framework, open the **DM Menu** (F12) and go to the **Settings**, click Import Compendium and paste that content there. It will merge the current content with the new one, if it find duplicates, the new ones will override the old ones.
 
@@ -66,9 +66,9 @@ Yes.
 
 ### What are the advantages over Roll20?
 
-MapTool is free, open source and extremely flexible. It's not browser based so you have to download and install it, but because of that, it doesn't depend on a remote server and you can have really high resolution images. If you don't find a framework for your RPG of choice, you can make your own and share with others.
+MapTool is free, open source and extremely flexible. It's not browser-based so you have to download and install it, but because of that, it doesn't depend on a remote server. That means you're not dependent on the Roll20 servers, you can use really high resolution images and you're not restricted in storage size. MapTool supports advanced features like Dynamic Lighting, Vision, Fog of War and much more. MapTool also features its own scripting language - allowing you to code and share your own creations. MapTool already has a large library of ready-to-use "drop-in" resources to enhance your game! Some of these resources include animated doors, localized audio, teleport pads, random treasure generators and weather effects. Features like these require a subscription from the other guys! If you don't find a framework for your RPG of choice, you can make your own and share with others!
 
-The 5e Framework is a D&D 5th edition framework, it's easy to edit content and it automates a lot of rolls other gameplay mechanics.
+The 5e-Framework is a self-contained solution to playing D&D 5th edition with MapTool. The framework is fully-featured with a compendium and can automate most gameplay mechanics. It can assist with game rules, character creation, attack and damage rolls, applying conditions, spell casting, resource management and more - all without needing to leave MapTool. The expansive compendium includes all SRD content and functions similar to the Roll20 compendium. It's easy to edit and easy to expand - allowing for the quick import of monsters and spells from D&D Beyond. The framework also includes a language system, increasing the level of immersion.
 
 Some of these advantages are subjective to your expectations, use the tool best suited for you.
 
