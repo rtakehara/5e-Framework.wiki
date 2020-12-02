@@ -1,3 +1,10 @@
+#### 2.5.5
+
+* Added link to Class Spell Lists from the Spellcasting Sheet
+* Slight changes to darkvision color tint
+* Fixed spelling errors
+* Fixed tiny bugs
+
 #### 2.5.4
 
 * Dice rolls made from equipment, features or spells will display an link to the description dialog
