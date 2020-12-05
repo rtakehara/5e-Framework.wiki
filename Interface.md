@@ -70,8 +70,11 @@ You can customize MapTool interface any way you prefer, as a starting point, you
 |:---:|:---:|---|
 |`Shift+F1`|GM|Share token image|
 |`F2`|GM|Hide/Show selected tokens|
+|`F2`|Player|Interact with object|
 |`F3`|GM|Expose Fog of War|
+|`F3`|Player|Make a Dice Roll|
 |`F4`|GM|Center Players on Current View|
+|`F4`|Player|Opens the Statblock Frame|
 |`F5`|GM|Next Turn|
 |`F6`|GM|Request rolls from selected tokens|
 |`F7`|Player and GM|Opens the conditions menu|
