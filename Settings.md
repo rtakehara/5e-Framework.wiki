@@ -44,7 +44,7 @@ Changes interface settings.
 **Dark Mode:** change the theme of some interface elements from light to dark.  
 **Automatically replace dice formulas:** search any markdown text for dice roll formulas and make them clickable.  
 **Automatically link NPC spell lists:** search spell lists in spell caster NPCs and make them clickable.  
-**Hide new NPCs from players:** New NPCs are set to hidden when created.
+**Hide new NPCs from players:** New NPCs are set to hidden when created.  
 **Hidden opacity:** sets the hidden token opacity, defaults to 40.  
 **Statblock Frames:** switch statblocks to open all on the same frame, players on one frame and NPCs on a different frame or open every token on it's own frame
 
