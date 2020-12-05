@@ -31,12 +31,23 @@ Sets options that changes how the game works.
 **Auto Set Initiative:** When checked, initiative roll results are automatically applied to the initiative tracker.  
 **Use Dexterity to break ties:** When checked, places the dexterity value as a decimal value in the initiative tracker so if two characters have the same initiative value, the one with more dexterity goes first.  
 **Re-Roll Initiative every Round:** Rerolls initiative to all combatents once a new round starts, going back to previous rounds will not undo the reroll
+**Default to keep players on initiative tracker:** will keep the players on the initiative tracker when you clear the initiative.  
+**Roll NPC HP**: Rolls NPC hit die to make them with random HP.  
+**Interaction Distance:** define the distance the interact feature works, in feet.
 
 ### Display Settings
 
 Changes interface settings.
 
-**Initiative token size:** Sets the size of tokens in the Initiative Overlay in pixels, values between 30 and 100 may break the interface but you can set any value above 0.
+**Initiative token size:** Sets the size of tokens in the Initiative Overlay in pixels, values between 30 and 100 may break the interface but you can set any value above 0.  
+**Elevation Bar scale (in feet):** Sets the size in feet of the elevation bar, defaults to 60.  
+**Dark Mode:** change the theme of some interface elements from light to dark.  
+**Automatically replace dice formulas:** search any markdown text for dice roll formulas and make them clickable.  
+**Automatically link NPC spell lists:** search spell lists in spell caster NPCs and make them clickable.  
+**Hide new NPCs from players:** New NPCs are set to hidden when created.
+**Hidden opacity:** sets the hidden token opacity, defaults to 40.  
+**Statblock Frames:** switch statblocks to open all on the same frame, players on one frame and NPCs on a different frame or open every token on it's own frame
+
 
 # Compendium
 
@@ -138,12 +149,12 @@ Sets a list of URL to dice audio clips to load, as well as if the audio clips sh
 
 Changes various player permissions across the framework.
 
-**Edit Comendium:** Allows players to change Items on the compendium, such as spells, equipment and features.
-**Open Shared Window:** Allows players to open the Shared frame to any or all players.
-**Close Shared Window:** Allows players to close the Shared frame to any or all players.
-**Access to Bestiary:** Allows players to open and see creatures loaded on the bestiary.
+**Edit Comendium:** Allows players to change Items on the compendium, such as spells, equipment and features.  
+**Open Shared Window:** Allows players to open the Shared frame to any or all players.  
+**Close Shared Window:** Allows players to close the Shared frame to any or all players.  
+**Access to Bestiary:** Allows players to open and see creatures loaded on the bestiary.  
 **Identify Equipment:** Allows players to set equipment as identified or unidentified.
 
 ### Table Blacklist
 
-Coming soon
+Defines a list of tables that shouldn't show up on the Compendium Tables, such as weather effects, dice images, other system related tables.
