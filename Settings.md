@@ -30,7 +30,7 @@ Sets options that changes how the game works.
 
 **Auto Set Initiative:** When checked, initiative roll results are automatically applied to the initiative tracker.  
 **Use Dexterity to break ties:** When checked, places the dexterity value as a decimal value in the initiative tracker so if two characters have the same initiative value, the one with more dexterity goes first.  
-**Re-Roll Initiative every Round:** Rerolls initiative to all combatents once a new round starts, going back to previous rounds will not undo the reroll
+**Re-Roll Initiative every Round:** Rerolls initiative to all combatents once a new round starts, going back to previous rounds will not undo the reroll.  
 **Default to keep players on initiative tracker:** will keep the players on the initiative tracker when you clear the initiative.  
 **Roll NPC HP**: Rolls NPC hit die to make them with random HP.  
 **Interaction Distance:** define the distance the interact feature works, in feet.
