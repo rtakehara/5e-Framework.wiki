@@ -1,3 +1,11 @@
+#### 2.5.6
+
+* New interface to prepare all, none or selected spells
+* Tweaks to shortcut, now players `F2`, `F3` and `F4` will Interact (may not work on MapTool 1.7.0), Roll dice and open Statblock, GM shortcuts remain unchanged
+* Spellcasting now has an option to consume resources instead of slots (eg.: Charges)
+* Reroll Initiative Every Round option now finally works
+* small bugfixes
+
 #### 2.5.5
 
 * Added link to Class Spell Lists from the Spellcasting Sheet
