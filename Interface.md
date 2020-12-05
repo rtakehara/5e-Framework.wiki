@@ -38,7 +38,7 @@ You can customize MapTool interface any way you prefer, as a starting point, you
 
 |Icon|Option|Hotkey|Description|
 |:---:|---|:---:|---|
-|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Party_Menu.png)|**Party**||Opens the [Manage Party](manage-party) Window|
+|![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Party_Menu.png)|**Party**|`F8`|Opens the [Manage Party](manage-party) Window|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/PC.png)|**Player Menu**||Opens the [Player Menu](Interface#player-menu)|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/Settings.png)|**Settings**||Opens the [Settings](settings) Window|
 |![](https://github.com/rtakehara/5e-Framework/blob/master/Resources/Wiki/NPC.png)|**Set NPC**||Set Selected Token as [NPC](npc-tokens)|
