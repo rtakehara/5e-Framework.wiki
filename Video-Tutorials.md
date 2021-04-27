@@ -35,3 +35,7 @@
 
 [![](https://img.youtube.com/vi/9rVo2Yj-xcw/mqdefault.jpg)](https://www.youtube.com/watch?v=9rVo2Yj-xcw&list=PLD4i-ngGs9thEXoHaxzRqD0b3zWcmpAOn)  
 [Maptool Tutorials by Thomas Chapman](https://www.youtube.com/watch?v=9rVo2Yj-xcw&list=PLD4i-ngGs9thEXoHaxzRqD0b3zWcmpAOn) (28 videos)
+
+[![](https://img.youtube.com/vi/nbKCzseBgTI/mqdefault.jpg)](https://youtu.be/nbKCzseBgTI)  
+[Maptool The Simple Way by Dragons Are Real Podcast](https://youtu.be/nbKCzseBgTI) (10:50)
+
