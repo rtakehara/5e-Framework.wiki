@@ -9,6 +9,15 @@
 [![](https://img.youtube.com/vi/o91V9_gLmn8/mqdefault.jpg)](https://youtu.be/o91V9_gLmn8)  
 [Custom Character Creation - Maptools D&D 5e Tutorial](https://youtu.be/o91V9_gLmn8) (15:25)
 
+[![](https://img.youtube.com/vi/_KeTqxcnaU4/mqdefault.jpg)](https://youtu.be/_KeTqxcnaU4)  
+[Creating a Monster Part 1 - Maptools D&D 5e Tutorial](https://youtu.be/_KeTqxcnaU4) (11:05)
+
+[![](https://img.youtube.com/vi/Hq90TieP-BY/mqdefault.jpg)](https://youtu.be/Hq90TieP-BY)  
+[Creating a Monster Part 2 - Maptools D&D 5e Tutorial](https://youtu.be/Hq90TieP-BY) (13:23)
+
+[![](https://img.youtube.com/vi/YI_JuX3O7ew/mqdefault.jpg)](https://youtu.be/YI_JuX3O7ew)  
+[Managing Combat Encounters - Maptools D&D 5e Tutorial](https://youtu.be/YI_JuX3O7ew) (17:06)
+
 # Version 2.4
 
 [![](https://img.youtube.com/vi/U-iQyKN2G08/mqdefault.jpg)](https://youtu.be/U-iQyKN2G08)  
