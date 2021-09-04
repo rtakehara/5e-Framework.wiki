@@ -8,9 +8,9 @@ Closes the Shared frame on all players.
 
 Open the about window, displaying current MapTool and Framework versions, as well as links to links to the framework's latest versions and bug report page.
 
-### Currency Value (currently not working)
+### Currency Value
 
-Sets currency values for conversion.
+Sets currency values for conversion. All values are fractions of a Gold Piece, even thought you can change the value of the GP itself. It also includes the weight of an individual coin, defaults to 0.02 lb. but can be set to zero or any other value.
 
 ### Starting Map
 
