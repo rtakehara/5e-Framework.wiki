@@ -1,3 +1,15 @@
+#### 2.5.7
+
+* Added a "Note" field to classes, now Circle of the Land Druids can track the spells at level up properly
+* Fixed some Druid bugs
+* Included an option to change currency weight, including zero
+* Cleaned the interface for setting currency value
+* Character currency interface now includes conversion rates and weight
+* Fixed blank Monsters when setting them to instance, than back to normal
+* Small bug fixes
+* Small interface fixes
+* Added missing equipment (vehicles) a few magical items
+
 #### 2.5.6
 
 * New interface to prepare all, none or selected spells
