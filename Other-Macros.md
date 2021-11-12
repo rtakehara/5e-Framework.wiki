@@ -1,7 +1,7 @@
 GM Macros, Campaign Macros, Elevation, range and Light
 
 ## Interact Functionality
-The purpose of this is to enable players to interact with tokens in the object layer. By default, maptool does not allow interaction to tokens in other layers. But with this funtionality you can let players interact with lights for example that are placed in the object layer.
+The purpose of this is to enable players to interact with tokens like lights in the object layer. By default, maptool does not allow interaction to tokens in other layers. But with this funtionality you can let players interact with lights for example that are placed in the object layer.
 
 ### Light token 
 A light token has been probided in the DM page. Copy and paste this token to act as your stationary lights. The token has the some useful macros.
