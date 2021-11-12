@@ -8,7 +8,7 @@ A light token has been probided in the DM page. Copy and paste this token to act
 * **Snap to grid**
 * **Light**: Select the appropriate light source.
 * **Interact**: This turns on/off the light.
-* **Send to Hidden**: The hidden layer still sheds light, so you can light your maps without having the tokens visible. Not that tokens can only interact if they can see the token atm.
+* **Send to Hidden**: The hidden layer still sheds light, so you can light your maps without having the tokens visible. Note that interact macro only searches the object layer and tokens that are not hidden using 'Visible to Player' setting. _If you want interaction and the light to be hidden, try using the opacity setting._
 
 ### Interact macro on PC/NPC tokens
 This searches for interactable tokens nearby and uses their interact macro. So in the case of lights, it will turn on and off neaby lights. By default it searches only 5ft around the token.
