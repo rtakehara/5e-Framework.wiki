@@ -76,7 +76,9 @@ Some of these advantages are subjective to your expectations, use the tool best 
 
 ### Does it have D&D Beyond integration?
 
-It has partial intergration. Currently, you can import Monsters and Spells from D&D Beyond.
+It has partial intergration. Currently, you can import Monsters and Spells individually from D&D Beyond.
+
+You can also import public characters but this feature may not work 100% of the time
 
 ### Does it support Pathfinder 2?
 
